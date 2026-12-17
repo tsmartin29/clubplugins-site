@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i18n="home.title">ClubPlugins: software de música para DJs e produtores no Mac</title>
+<meta data-i18n="home.meta.description" name="description" content="SpinList para DJs (grátis), três instrumentos de club, SampleGenie e ClubFill ($10 cada), ClubMaster para masters de club rápidos das suas próprias faixas (early access, já disponível) e o ClubFilter grátis. Feito para Mac.">
+<meta data-i18n="home.meta.og-title" property="og:title" content="ClubPlugins: software de música para DJs e produtores no Mac">
+<meta data-i18n="home.meta.og-description" property="og:description" content="SpinList é grátis. Instrumentos e SampleGenie: $10 cada, teste de 7 dias.">
+<meta property="og:image" content="https://clubplugins.com/assets/og-home-2026-10-18.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://clubplugins.com/pt/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#191918">
+<link rel="icon" href="/assets/mark-clean.png">
+<link rel="apple-touch-icon" href="/assets/icon-512.png">
+<script>
+// Old one-page links (ads, emails, plug-ins) pointed at sections of this page; send them to the page that now holds them.
+(function () {
+  var to = { cluborgan: "/instruments/#cluborgan", clubsynth: "/instruments/#clubsynth", clubanalog: "/instruments/#clubanalog",
+    instruments: "/instruments/", shop: "/instruments/",
+    samplegenie: "/tools/#samplegenie", clubfill: "/pt/clubfill/", launch: "/spinlist/", phone: "/spinlist/", clubfilter: "/clubfilter/",
+    spinlist: "/spinlist/", next: "/clubmaster/", join: "/clubmaster/#list", clubmaster: "/clubmaster/" }[location.hash.slice(1)];
+  if (to) { var p = to.split("#"); location.replace(p[0] + location.search + (p[1] ? "#" + p[1] : "")); }   // keeps utm_* tags
+})();
+</script>
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.pair { display: grid; gap: 20px; }
+.pair .media { margin-top: clamp(40px, 6vw, 64px); }
+@media (min-width: 760px) { .pair { grid-template-columns: 1fr 1fr; } }
+.pair figcaption { font-size: 15px; color: var(--fg2); margin-top: 10px; }
+</style>
+<link rel="alternate" hreflang="en" href="https://clubplugins.com/">
+<link rel="alternate" hreflang="es" href="https://clubplugins.com/es/">
+<link rel="alternate" hreflang="nl" href="https://clubplugins.com/nl/">
+<link rel="alternate" hreflang="it" href="https://clubplugins.com/it/">
+<link rel="alternate" hreflang="pt" href="https://clubplugins.com/pt/">
+<link rel="alternate" hreflang="x-default" href="https://clubplugins.com/">
+<link rel="stylesheet" href="/assets/lang.css">
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a data-i18n="home.a.clubplugins" class="brand" href="/pt/"><img src="/assets/mark-clean.png" alt="" width="22" height="22">ClubPlugins</a>
+  <div class="lang" role="group" aria-label="Idioma"><a href="/" hreflang="en" lang="en">EN</a><span aria-hidden="true">|</span><a href="/es/" hreflang="es" lang="es">ES</a><span aria-hidden="true">|</span><a href="/nl/" hreflang="nl" lang="nl">NL</a><span aria-hidden="true">|</span><a href="/it/" hreflang="it" lang="it">IT</a><span aria-hidden="true">|</span><a href="/pt/" hreflang="pt" lang="pt" aria-current="true">PT</a></div>
+  <nav data-i18n="home.nav.aria-label.products" aria-label="Produtos"><a data-i18n="home.a.spinlist" href="/pt/spinlist/">SpinList</a><a data-i18n="home.a.instruments" href="/pt/instruments/">Instrumentos</a><a data-i18n="home.a.clubmaster" href="/pt/clubmaster/">ClubMaster</a><a data-i18n="home.a.tools" href="/pt/tools/">Utilitários</a><a href="/pt/cover4/">Empresas parceiras</a><a data-i18n="home.a.support" href="/pt/support/">Suporte</a><a data-i18n="home.a.github" href="https://github.com/tsmartin29" rel="me noopener">GitHub</a></nav>
+</div></header>
+
+<main>
+  <section class="band hero"><div class="wrap">
+    <span data-i18n="home.span.clubplugins-music-software" class="label">ClubPlugins · software de música para Mac</span>
+    <h1 data-i18n="home.h1.spinlist-is-free">SpinList é grátis.<span>Os plug-ins custam $10 cada.</span></h1>
+    <ul class="lines">
+      <li data-i18n="home.li.spinlist-dj-library">SpinList: biblioteca para DJ e preparação de USB, grátis</li>
+      <li data-i18n="home.li.cluborgan-clubsynth-clubanalog">ClubOrgan, ClubSynth, ClubAnalog, SampleGenie: teste de 7 dias, os preços incluem impostos</li>
+      <li data-i18n="home.li.clubmaster-early-access">ClubMaster: early access já disponível, $30, teste de 7 dias · cinco efeitos: 27 de novembro</li>
+    </ul>
+    <div class="row"><a data-i18n="home.a.spinlist-2" class="btn" href="/pt/spinlist/">SpinList</a><a data-i18n="home.a.instruments-2" class="btn alt" href="/pt/instruments/">Instrumentos</a></div>
+    <div class="phonecap">
+      <h2 data-i18n="home.h2.mac-now-spinlist">Mac agora · SpinList e ClubMaster chegando para Windows</h2>
+      <p data-i18n="home.p.we-ll-email">Vamos enviar o link por e-mail para você. Abra no seu Mac.</p>
+      <form novalidate data-phonecap="All trials">
+        <div class="field"><input data-i18n="home.input.placeholder.your-email" type="email" name="email" placeholder="Seu e-mail" autocomplete="email" required aria-label="Seu e-mail"><button data-i18n="home.button.email-me-the" class="btn" type="submit">Envie o link por e-mail</button></div>
+        <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="msg" role="status"></p>
+        <p data-i18n="home.p.one-email-with" class="fine">Um e-mail com seu link, nada mais. Sem lista de marketing. <a href="/pt/privacy.html">Privacidade</a></p>
+      </form>
+    </div>
+    <div class="laptop"><div class="scr"><div><video data-i18n="home.video.aria-label.spinlist-library-overview" data-loop muted loop playsinline preload="none" poster="/assets/video/spin-library.jpg" width="1440" height="884" aria-label="Biblioteca do SpinList: cards de visão geral de tempo, tom e energia acima da lista de faixas">
+      <source src="/assets/video/spin-library.mp4" type="video/mp4"><source src="/assets/video/spin-library.webm" type="video/webm"></video></div></div><div class="base"></div></div>
+  </div></section>
+
+  <section class="band ch"><div class="wrap">
+    <span data-i18n="home.span.spinlist-dj-software" class="label">SpinList · software para DJ · grátis</span>
+    <p data-i18n="home.p.the-problem-dj" class="problem"><b>O problema</b>Um DJ confere tudo no rekordbox, e o USB ainda falha na balada.</p>
+    <h2 data-i18n="home.h2.trust-your-usb">Confie no seu USB.<span>Biblioteca de DJ grátis e preparação de USB para Mac.</span></h2>
+    <ul class="lines">
+      <li data-i18n="home.li.usb-for-cdj">USB para players no estilo CDJ / XDJ, verificado antes e depois da gravação</li>
+      <li data-i18n="home.li.key-detection-67">Detecção de tom 67% exata em 604 clipes do GiantSteps · rekordbox 59%</li>
+      <li data-i18n="home.li.no-rekordbox-needed">Sem precisar do rekordbox · Players de DJ: upgrade pago, em breve</li>
+      <li data-i18n="home.li.mac-now-coming">Mac já · Em breve para Windows</li>
+    </ul>
+    <div class="row"><a data-i18n="home.a.spinlist-3" class="btn" href="/pt/spinlist/">SpinList</a><a data-i18n="home.a.download-free" class="btn alt" data-download="spinlist" href="/pt/spinlist/#download">Baixar · grátis</a></div>
+    <figure class="media"><video data-i18n="home.video.aria-label.sending-playlist-to" data-loop muted loop playsinline preload="none" poster="/assets/video/spin-usb.jpg" width="1440" height="884" aria-label="Enviando uma playlist para o USB e, depois, o resultado verificado: pronto para a cabine">
+      <source src="/assets/video/spin-usb.mp4" type="video/mp4"><source src="/assets/video/spin-usb.webm" type="video/webm"></video></figure>
+  </div></section>
+
+  <section class="band ch"><div class="wrap">
+    <span data-i18n="home.span.instruments-au-vst3" class="label">Instrumentos · AU / VST3 / standalone</span>
+    <h2 data-i18n="home.h2.three-club-instruments">Três instrumentos de clube, $10 cada.<span>250 presets no total.</span></h2>
+    <ul class="lines">
+      <li data-i18n="home.li.cluborgan-75-presets">ClubOrgan: 75 presets em 80 órgãos</li>
+      <li data-i18n="home.li.clubsynth-75-presets">ClubSynth: 75 presets em 200 sons</li>
+      <li data-i18n="home.li.clubanalog-100-presets">ClubAnalog: 100 presets, 4 modelos de filtro</li>
+    </ul>
+    <div class="row"><a data-i18n="home.a.instruments-3" class="btn" href="/pt/instruments/">Instrumentos</a></div>
+    <figure class="fig"><div class="media"><video data-i18n="home.video.aria-label.cluborgan-playing-riff" data-clip playsinline preload="none" poster="/assets/video/cluborgan.jpg" width="1600" height="872" aria-label="ClubOrgan tocando um riff da faixa That Body, de Tommy Martin">
+      <source src="/assets/video/cluborgan.mp4" type="video/mp4"><source src="/assets/video/cluborgan.webm" type="video/webm"></video></div>
+      <figcaption data-i18n="home.figcaption.cluborgan-playing-riffs">ClubOrgan, tocando riffs das próprias faixas de Tommy Martin.</figcaption></figure>
+  </div></section>
+
+  <section class="band ch"><div class="wrap">
+    <span data-i18n="home.span.clubmaster-early-access" class="label">ClubMaster · early access · $30 · já disponível</span>
+    <h2 data-i18n="home.h2.clubmaster-mixing-and">ClubMaster: masters de club rápidos das suas próprias faixas.<span>Para testar, mandar para DJs e tocar, antes que um profissional as mixe e as masterize.</span></h2>
+    <ul class="lines">
+      <li data-i18n="home.li.compared-with-the">Comparado com a referência, com o mesmo volume percebido</li>
+      <li data-i18n="home.li.mix-problems-ranked">Problemas de mixagem ordenados por impacto, com um botão de correção para cada um (Ableton Live)</li>
+      <li data-i18n="home.li.mixing-and-mastering">Um master de referência, potente e pronto para o club, em um só plug-in: MIX &amp; MASTER, Fix the mix, etapas guiadas</li>
+      <li data-i18n="home.li.pro-more-valuable">Um engenheiro profissional de mixagem e masterização vale muito mais do que esta ferramenta, e o ClubMaster não substitui nenhum: quando a faixa estiver pronta para o lançamento, leve-a a um profissional</li>
+      <li data-i18n="home.li.five-effects-alongside">Cinco efeitos junto com ele: ClubTame, ClubEQ, ClubLimit, ClubHeat, ClubClip</li>
+      <li data-i18n="home.li.mac-now-coming-2">Mac já · Em breve para Windows</li>
+    </ul>
+    <div class="row"><a data-i18n="home.a.clubmaster-2" class="btn" href="/pt/clubmaster/">ClubMaster</a><a data-i18n="home.a.clubmaster-trial" class="btn alt" data-download="cm" href="/pt/download/clubmaster">Baixar o teste de 7 dias</a></div>
+    <figure class="fig"><div class="media"><img data-i18n="home.img.alt.clubmaster-compare-page" loading="lazy" src="/assets/new/clubmaster-compare.jpg" width="2440" height="1636" alt="Página Compare do ClubMaster: equilíbrio tonal da sua mixagem em relação às faixas de referência, estatísticas de loudness, punch, largura e graves, anel de proximidade e maiores diferenças"></div></figure>
+  </div></section>
+
+  <section class="band ch"><div class="wrap">
+    <span data-i18n="home.span.tools" class="label">Utilitários</span>
+    <p data-i18n="home.p.the-problem-producer" class="problem"><b>O problema</b>Um produtor tem 40 sample packs, e encontrar um kick bom significa clicar em pastas cheias de arquivos chamados Kick_01 até Kick_400.</p>
+    <h2 data-i18n="home.h2.samplegenie-sorts-every">SampleGenie organiza cada sample pelo som.<span>SampleGenie $10 · ClubFilter grátis · ClubFill $10</span></h2>
+    <ul class="lines">
+      <li data-i18n="home.li.samplegenie-ranks-the">SampleGenie: classifica os samples que você mais usa nos seus sets no Live</li>
+      <li data-i18n="home.li.clubfilter-26-filter">ClubFilter: 26 efeitos de filtro, até 4 empilhados, com faixas Journey</li>
+      <li data-i18n="home.li.clubfill-fills-builds">ClubFill: fills, builds e drops que caem exatamente no drop</li>
+    </ul>
+    <div class="row"><a data-i18n="home.a.tools-2" class="btn" href="/pt/tools/">Utilitários</a></div>
+    <div class="pair">
+      <figure><div class="media"><picture><source srcset="/assets/new/samplegenie-hero.webp" type="image/webp"><img data-i18n="home.img.alt.samplegenie-matched-kicks" src="/assets/new/samplegenie-hero.png" width="1600" height="1061" loading="lazy" alt="SampleGenie: lista de kicks correspondentes, agulha de correspondência, rack de 16 pads"></picture></div><figcaption data-i18n="home.figcaption.samplegenie-10">SampleGenie · $10</figcaption></figure>
+      <figure><div class="media"><img data-i18n="home.img.alt.clubfilter-four-stacked" src="/assets/new/clubfilter-hero.jpg" width="2104" height="1400" loading="lazy" alt="ClubFilter: quatro camadas empilhadas sob uma exibição de curva"></div><figcaption data-i18n="home.figcaption.clubfilter-free">ClubFilter · grátis</figcaption></figure>
+    </div>
+  </div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <span data-i18n="home.span.2026-clubplugins-llc">© 2026 ClubPlugins LLC</span>
+  <a data-i18n="home.a.support-2" href="/pt/support/">Suporte</a><a data-i18n="home.a.github-2" href="https://github.com/tsmartin29" rel="me noopener">GitHub</a><a data-i18n="home.a.terms" href="/pt/terms.html">Termos</a><a data-i18n="home.a.all-sales-are" href="/pt/refunds.html">Todas as vendas são finais</a><a data-i18n="home.a.privacy" href="/pt/privacy.html">Privacidade</a><a data-i18n="home.a.support-clubplugins-com" href="mailto:support@clubplugins.com">support@clubplugins.com</a><a href="/" hreflang="en" lang="en">English</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="/it/" hreflang="it" lang="it">Italiano</a>
+  <span data-i18n="home.span.rekordbox-cdj-and" class="tm">rekordbox, CDJ e XDJ são marcas registradas da AlphaTheta Corporation; a SpinList não é afiliada nem endossada pela AlphaTheta. Ableton Live é uma marca registrada da Ableton AG.</span>
+<a data-i18n="pt-only.feedback" href="mailto:support@clubplugins.com?subject=Tradu%C3%A7%C3%A3o">Viu algo estranho na tradução? Fale com a gente</a></div></footer>
+<script src="/assets/site.js"></script>
+  <!-- Netlify Forms, declared once so the deploy detects them (19 Oct 2026). site.js posts to them from every page. -->
+  <form name="trial-signup" data-netlify="true" netlify-honeypot="company" hidden><input type="email" name="email"><input type="text" name="product"><input type="text" name="phone"><input type="text" name="source"><input type="text" name="company"></form>
+  <form name="launch-list" data-netlify="true" netlify-honeypot="company" hidden><input type="email" name="email"><input type="text" name="interests"><input type="text" name="source"><input type="text" name="company"></form>
+  <form name="phone-capture" data-netlify="true" netlify-honeypot="company" hidden><input type="email" name="email"><input type="text" name="products"><input type="text" name="source"><input type="text" name="company"></form>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

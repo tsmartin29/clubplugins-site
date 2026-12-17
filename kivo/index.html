@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kivo | Driver early list</title>
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="googlebot" content="noindex,nofollow">
+<meta name="description" content="Kivo driver early list.">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="data:,">
+<style>
+:root{--night:#0b1f3a;--night2:#12305a;--amber:#ffb43a;--paper:#fff;--ink:#0b1f3a;--mute:#4a5a70;--line:#c9d2de;--err:#b3261e;--ok:#0d6b3f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:#fff;font:17px/1.5 -apple-system,BlinkMacSystemFont,"Avenir Next","Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.wrap{max-width:30rem;margin:0 auto;padding:0 20px}
+header{padding:36px 0 8px}
+.mark{font-weight:800;font-size:3.4rem;letter-spacing:-.05em;line-height:1;margin:0}
+.mark span{color:var(--amber)}
+.road{height:0;border-top:4px dashed var(--amber);margin:20px 0 22px;opacity:.9}
+h1{font-size:1.55rem;line-height:1.2;letter-spacing:-.02em;margin:0 0 10px}
+.lede{color:#d3dcea;margin:0 0 6px}
+.notice{background:var(--night2);border-left:4px solid var(--amber);padding:12px 14px;border-radius:0 8px 8px 0;margin:18px 0 26px;color:#fff;font-size:.95rem}
+form{background:var(--paper);color:var(--ink);border-radius:16px;padding:22px 18px 20px;margin-bottom:28px}
+label,legend{display:block;font-weight:700;font-size:.95rem;margin:0 0 6px;padding:0}
+.field{margin:0 0 16px}
+input[type=text],input[type=tel],input[type=number]{width:100%;font:inherit;font-size:1.06rem;padding:13px 12px;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);min-height:48px}
+input:focus-visible,button:focus-visible,a:focus-visible,.tier input:focus-visible+span{outline:3px solid #1b66d6;outline-offset:2px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row3{display:grid;grid-template-columns:1fr 1fr 5.5rem;gap:10px}
+fieldset{border:0;margin:0 0 16px;padding:0;min-width:0}
+.tier{display:block;margin:0 0 8px;position:relative}
+.tier input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.tier span{display:block;border:2px solid var(--line);border-radius:10px;padding:12px 14px;min-height:52px;font-weight:700}
+.tier small{display:block;font-weight:400;color:var(--mute);font-size:.88rem}
+.tier input:checked+span{border-color:var(--ink);background:#eef3fa;box-shadow:inset 5px 0 0 var(--amber)}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+button.go{width:100%;font:inherit;font-weight:800;font-size:1.1rem;min-height:54px;border:0;border-radius:12px;background:var(--amber);color:var(--night);cursor:pointer}
+button.go[disabled]{opacity:.6}
+.msg{min-height:1.4em;margin:12px 0 0;font-weight:600;font-size:.95rem}
+.msg.err{color:var(--err)}.msg.ok{color:var(--ok)}
+.priv{font-size:.85rem;color:var(--mute);margin:14px 0 0}
+.done{display:none;background:#fff;color:var(--ink);border-radius:16px;padding:24px 18px;margin-bottom:28px}
+.done h2{margin:0 0 6px;font-size:1.3rem}
+.show-done form{display:none}.show-done .done{display:block}
+.why{margin:0 0 26px}
+.why h2{font-size:1.3rem;line-height:1.25;letter-spacing:-.01em;margin:0 0 4px}
+.why .sub{color:#d3dcea;font-size:.95rem;margin:0 0 14px}
+.why ul{list-style:none;margin:0;padding:0}
+.why li{background:var(--night2);border-radius:12px;padding:14px 14px 12px;margin:0 0 10px;border-left:4px solid var(--amber)}
+.why .k{margin:0;font-weight:700;font-size:1.02rem;line-height:1.35}
+.why .k small{display:block;font-weight:400;font-size:.92rem;color:#d3dcea;margin-top:2px}
+.why .u{margin:8px 0 0;padding-top:8px;border-top:1px solid #2a4570;font-size:.9rem;color:#c3cfe2}
+.why .u b{color:#fff;font-weight:700}
+.why .u a{color:#c3cfe2;white-space:nowrap}
+.why .tm{font-size:.8rem;color:#9fb0c9;margin:10px 0 0}
+.contact{border-top:1px solid #2a4570;padding:22px 0 8px}
+.contact h2{font-size:1.1rem;margin:0 0 4px}
+.contact p{margin:2px 0;color:#d3dcea}
+.contact a{color:#fff}
+.save{display:flex;align-items:center;justify-content:center;min-height:54px;margin:16px 0 8px;border:2px solid var(--amber);border-radius:12px;color:var(--amber)!important;font-weight:800;text-decoration:none}
+footer{padding:18px 0 40px;font-size:.82rem;color:#9fb0c9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (min-width:700px){.wrap{max-width:34rem}header{padding-top:72px}.mark{font-size:4.4rem}}
+@media (prefers-reduced-motion:no-preference){.road{animation:slide 1.2s ease-out both}@keyframes slide{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <p class="mark" aria-label="Kivo">kivo<span>.</span></p>
+  <div class="road" aria-hidden="true"></div>
+  <h1>Drivers: get on the early list.</h1>
+  <p class="lede">Leave your details and we will contact you when there is news.</p>
+</header>
+<p class="notice"><strong>Kivo is not yet operating.</strong> Signing up is not an offer of work.</p>
+
+<section class="why" aria-labelledby="wh">
+  <h2 id="wh">Why drive with Kivo instead of Uber</h2>
+  <p class="sub">What Kivo is being built to do, next to how Uber works today.</p>
+  <ul>
+    <li><p class="k">You set your own price.<small>Kivo is being built so drivers name their price.</small></p>
+      <p class="u"><b>Uber:</b> Uber calculates the fare a driver sees. The driver accepts or declines. <a href="https://help.uber.com/en/driving-and-delivering/article/upfront-fares?nodeId=bc83ed7e-6725-41de-afcb-72d263e5589f" rel="noopener" target="_blank">Source</a></p></li>
+    <li><p class="k">A flat $0.50 a ride. Not a percentage.<small>Kivo is being built to charge one flat platform fee.</small></p>
+      <p class="u"><b>Uber:</b> its fee is the gap between what the rider pays and what the driver gets, and it varies trip to trip. <a href="https://www.uber.com/us/en/marketplace/pricing/service-fee" rel="noopener" target="_blank">Source</a></p></li>
+    <li><p class="k">Every cost, line by line, on every ride.<small>Kivo is being built to show each pass-through cost, such as insurance and card fee, separately.</small></p>
+      <p class="u"><b>Uber:</b> the Driver app shows a fare breakdown for the prior week each Monday. <a href="https://www.uber.com/us/en/drive/driver-app/service-fee" rel="noopener" target="_blank">Source</a></p></li>
+    <li><p class="k">Ratings tied to real rides.<small>Kivo is being built so a rating needs a real ride that both sides signed. Each side rates once per ride, and drivers rate riders too. A rider rates before taking their next ride. A driver has 3 rides before a rating is required. No company can edit a score.</small></p></li>
+    <li><p class="k">Bonuses that are optional.<small>Kivo is being built so any bonus is optional and based on results.</small></p>
+      <p class="u"><b>Uber:</b> its driver promotions vary based on market factors. <a href="https://www.uber.com/us/en/marketplace/pricing/driver-promotions" rel="noopener" target="_blank">Source</a></p></li>
+    <li><p class="k">We treat drivers with the respect we expect to receive.</p></li>
+  </ul>
+  <p class="tm">Uber statements come from Uber's US pages, read 8 Nov 2026, and can change. Uber is a trademark of its owner. Kivo is not affiliated with Uber.</p>
+</section>
+
+<main id="main">
+<form id="f" method="post" action="/.netlify/functions/kivo-signup" novalidate>
+  <div class="hp" aria-hidden="true"><label for="website">Leave this empty</label><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
+  <div class="field"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" required maxlength="80"></div>
+  <div class="field"><label for="phone">Phone</label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" required maxlength="30" placeholder="847-555-0123"></div>
+  <fieldset class="field"><legend>Vehicle</legend>
+    <div class="row3">
+      <div><label class="sr" for="make">Make</label><input type="text" id="make" name="make" placeholder="Make" required maxlength="40" autocomplete="off"></div>
+      <div><label class="sr" for="model">Model</label><input type="text" id="model" name="model" placeholder="Model" required maxlength="40" autocomplete="off"></div>
+      <div><label class="sr" for="year">Year</label><input type="text" id="year" name="year" placeholder="Year" required inputmode="numeric" maxlength="4" pattern="[0-9]{4}" autocomplete="off"></div>
+    </div>
+  </fieldset>
+  <fieldset><legend>Vehicle tier</legend>
+    <label class="tier"><input type="radio" name="tier" value="Limo" required><span>Limo<small>All black cars</small></span></label>
+    <label class="tier"><input type="radio" name="tier" value="SUV"><span>SUV</span></label>
+    <label class="tier"><input type="radio" name="tier" value="Sedan"><span>Sedan</span></label>
+  </fieldset>
+  <button class="go" type="submit" id="go">Get on the list</button>
+  <p class="msg" id="msg" role="status" aria-live="polite"></p>
+  <p class="priv"><strong>Privacy.</strong> We collect the name, phone number and vehicle details you enter here. They are emailed to the Kivo owner only. We do not sell or share them, and we use them only to contact you about Kivo. To have your details removed, email <a href="mailto:kivo@clubplugins.com">kivo@clubplugins.com</a>.</p>
+</form>
+<div class="done" id="done" role="status" tabindex="-1">
+  <h2>You are on the list.</h2>
+  <p>Thanks. We will contact you by phone when there is news. Kivo is not yet operating, and this is not an offer of work.</p>
+</div>
+</main>
+
+<section class="contact" aria-labelledby="ch">
+  <h2 id="ch">Tommy, Kivo</h2>
+  <p><a href="tel:+18479063427">847-906-3427</a></p>
+  <p><a href="mailto:kivo@clubplugins.com">kivo@clubplugins.com</a></p>
+  <a class="save" href="/kivo/tommy-kivo.vcf" download="Tommy-Kivo.vcf">Save contact</a>
+</section>
+<footer>Kivo is not yet operating. This page needs JavaScript to send the form.</footer>
+</div>
+<script>
+(function(){
+  var f=document.getElementById('f'),msg=document.getElementById('msg'),go=document.getElementById('go'),t0=Date.now();
+  function set(c,m){msg.className='msg '+c;msg.textContent=m}
+  f.addEventListener('input',function(){set('','')});
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d=new FormData(f),o={};d.forEach(function(v,k){o[k]=String(v)});
+    if(!o.name.trim())return set('err','Enter your name.');
+    if(o.phone.replace(/\D/g,'').length<10)return set('err','Enter a phone number with area code.');
+    if(!o.make.trim()||!o.model.trim())return set('err','Enter the vehicle make and model.');
+    if(!/^(19|20)\d\d$/.test(o.year.trim()))return set('err','Enter the vehicle year, like 2021.');
+    if(!o.tier)return set('err','Choose Limo, SUV or Sedan.');
+    o.elapsed=Date.now()-t0;o.js='1';
+    go.disabled=true;set('','Sending...');
+    fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(o)})
+      .then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j}})})
+      .then(function(x){
+        if(x.ok&&x.j.ok){document.body.classList.add('show-done');var dn=document.getElementById('done');dn.focus();dn.scrollIntoView({block:'center'})}
+        else{go.disabled=false;set('err',(x.j&&x.j.error)||'Could not send. Try again.')}
+      })
+      .catch(function(){go.disabled=false;set('err','No connection. Check your signal and try again.')});
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i18n="cover4.title">Cover4: órdenes de emergencia confirmadas por nombre cuando no hay red móvil ni Wi-Fi, para empresas socias | ClubPlugins</title>
+<meta data-i18n="cover4.meta.description" name="description" content="Cover4 es una vía de entrega sin conexión para órdenes de emergencia: se envían a todo el personal, se confirman por nombre y quedan en un registro firmado con detección de manipulaciones cuando no hay red móvil ni Wi-Fi. Para empresas de alertas, seguridad y tecnología para recintos, y para operadores de recintos y campus. Probado en banco, aún no probado en campo.">
+<meta data-i18n="cover4.meta.og-title" property="og:title" content="Cover4: órdenes de emergencia confirmadas por nombre cuando no hay red móvil ni Wi-Fi">
+<meta data-i18n="cover4.meta.og-description" property="og:description" content="Una vía de entrega sin conexión bajo tu app de alertas: órdenes enviadas a todo el personal, respondidas por nombre, con un registro firmado. Probado en banco, 34 solicitudes provisionales de patente en EE. UU. presentadas.">
+<meta property="og:image" content="https://clubplugins.com/assets/og-home-2026-10-18.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://clubplugins.com/es/cover4/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#191918">
+<link rel="icon" href="/assets/mark-clean.png">
+<link rel="apple-touch-icon" href="/assets/icon-512.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.badge { display: inline-block; margin: 0 0 22px; padding: 7px 16px; border: 1px solid var(--fg); border-radius: 999px; font-size: 14.5px; font-weight: 600; color: var(--fg); }
+.steps { list-style: none; margin: 0; padding: 0; counter-reset: s; }
+.steps li { counter-increment: s; padding: 16px 0 16px 46px; border-top: 1px solid var(--line); position: relative; color: var(--fg2); font-size: 17px; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 14px; width: 28px; height: 28px; border: 1px solid var(--fg); border-radius: 50%; font-size: 14px; font-weight: 600; color: var(--fg); display: grid; place-items: center; }
+.steps b { color: var(--fg); font-weight: 600; }
+.flowdiag { display: block; width: 100%; height: auto; margin: 8px 0 0; font-family: var(--ui); }
+.flowscroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.swipehint { display: none; font-size: 13px; color: var(--fg3); margin: 16px 0 0; }
+@media (max-width: 640px) { .flowscroll .flowdiag { width: 760px; max-width: none; } .swipehint { display: block; } }
+.layers4 { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 10px; }
+.layers4 li { display: grid; grid-template-columns: 170px 1fr; border: 1px solid var(--line); border-radius: 12px; background: var(--card); overflow: hidden; }
+.layers4 b { display: grid; place-items: center; padding: 12px; background: var(--accent); color: var(--accent-ink); font-size: 14.5px; font-weight: 600; letter-spacing: .02em; text-align: center; }
+.layers4 span { padding: 13px 18px; font-size: 15px; color: var(--fg); }
+@media (max-width: 600px) { .layers4 li { grid-template-columns: 1fr; } .layers4 b { place-items: start; padding: 8px 14px; text-align: left; } .layers4 span { padding: 10px 14px 12px; } }
+.stage { display: inline-block; margin: 0 8px 0 0; padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: .04em; color: var(--fg); }
+.shots { display: grid; gap: 22px; margin-top: 36px; }
+@media (min-width: 800px) { .shots { grid-template-columns: 2fr 1fr; align-items: start; } }
+.shots .media { margin: 0; }
+.phoneshot img { max-height: 560px; width: auto; margin: 0 auto; display: block; }
+.spec dt .stage { margin: 0 6px 6px 0; }
+</style>
+<link rel="alternate" hreflang="en" href="https://clubplugins.com/cover4/">
+<link rel="alternate" hreflang="es" href="https://clubplugins.com/es/cover4/">
+<link rel="alternate" hreflang="nl" href="https://clubplugins.com/nl/cover4/">
+<link rel="alternate" hreflang="it" href="https://clubplugins.com/it/cover4/">
+<link rel="alternate" hreflang="pt" href="https://clubplugins.com/pt/cover4/">
+<link rel="alternate" hreflang="x-default" href="https://clubplugins.com/cover4/">
+<link rel="stylesheet" href="/assets/lang.css">
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a data-i18n="cover4.a.clubplugins" class="brand" href="/es/"><img src="/assets/mark-clean.png" alt="" width="22" height="22">ClubPlugins</a>
+  <div class="lang" role="group" aria-label="Idioma"><a href="/cover4/" hreflang="en" lang="en">EN</a><span aria-hidden="true">|</span><a href="/es/cover4/" hreflang="es" lang="es" aria-current="true">ES</a><span aria-hidden="true">|</span><a href="/nl/cover4/" hreflang="nl" lang="nl">NL</a><span aria-hidden="true">|</span><a href="/it/cover4/" hreflang="it" lang="it">IT</a><span aria-hidden="true">|</span><a href="/pt/cover4/" hreflang="pt" lang="pt">PT</a></div>
+ <nav data-i18n="cover4.nav.aria-label.products" aria-label="Productos"><a data-i18n="cover4.a.spinlist" href="/es/spinlist/">SpinList</a><a data-i18n="cover4.a.instruments" href="/es/instruments/">Instrumentos</a><a data-i18n="cover4.a.clubmaster" href="/es/clubmaster/">ClubMaster</a><a data-i18n="cover4.a.tools" href="/es/tools/">Herramientas</a><a data-i18n="cover4.a.partner-companies" href="/es/cover4/" aria-current="page">Empresas socias</a><a data-i18n="cover4.a.support" href="/es/support/">Soporte</a></nav>
+</div></header>
+
+<main>
+ <section class="band hero"><div class="wrap">
+ <span data-i18n="cover4.span.34-provisional-patent" class="badge">34 solicitudes provisionales de patente en EE. UU.</span>
+ <span data-i18n="cover4.span.cover4-for-partner" class="label">Cover4 · para empresas socias</span>
+ <h1 data-i18n="cover4.h1.staff-get-the">El personal recibe la orden de emergencia y la responde por nombre, incluso cuando no hay red móvil ni Wi-Fi.</h1>
+ <ul class="lines">
+ <li data-i18n="cover4.li.cover4-is-an">Cover4 es una vía de entrega sin conexión para órdenes de emergencia: se envían a todo el personal, se confirman por nombre antes del plazo y quedan en un registro firmado con detección de manipulaciones.</li>
+ <li data-i18n="cover4.li.it-is-for">Es para empresas de alertas, seguridad y tecnología para recintos que lo quieren dentro de su propia app, y para operadores de recintos y campus.</li>
+ <li data-i18n="cover4.li.it-sits-alongside">Funciona junto a tus radios, megafonía, pantallas, alarma de incendios y app de alertas. No los sustituye.</li>
+ <li data-i18n="cover4.li.stage-today-bench">Fase actual: probado en banco con nuestras propias placas y simulado a escala de festival. Aún no probado en campo; el primer piloto es la prueba de campo.</li>
+ </ul>
+ <div class="row"><a data-i18n="cover4.a.talk-to-us" class="btn" href="mailto:partners@clubplugins.com?subject=Cover4%20partner">Habla con nosotros sobre una colaboración</a><a data-i18n="cover4.a.see-the-measured" class="btn alt" href="#proof">Ver los resultados medidos</a></div>
+ </div></section>
+
+ <section class="band" id="gap"><div class="wrap">
+ <h2 data-i18n="cover4.h2.when-an-order" class="sec-title">Cuando una orden llega a miles de personas del personal, nadie puede demostrar quién la recibió</h2>
+ <ul class="facts">
+ <li data-i18n="cover4.li.alerting-apps-send"><b>Las apps de alertas</b> envían por notificación push, SMS o mensaje en la app, que dependen de la red móvil, el Wi-Fi o internet. Esas son las primeras redes que se saturan en una multitud o con una tormenta. Un preprint de 2026 midió que las subidas de datos en estadios fallaban hasta el 46% de las veces en día de partido.</li>
+ <li data-i18n="cover4.li.radios-reach-whoever"><b>Las radios</b> llegan a quien está en el canal y escuchando, y no dejan constancia de quién oyó la orden.</li>
+ <li data-i18n="cover4.li.the-result-supervisor"><b>El resultado:</b> un supervisor cuenta personas por radio justo en el momento que más importa.</li>
+ </ul>
+ </div></section>
+
+ <section class="band" id="what"><div class="wrap">
+ <h2 data-i18n="cover4.h2.what-cover4-does" class="sec-title">Qué hace Cover4</h2>
+ <div class="extras">
+ <div><h3 data-i18n="cover4.h3.orders-sent-to">Órdenes enviadas a todo el personal</h3><p data-i18n="cover4.p.stop-hold-evacuate">STOP, HOLD, evacuación y refugio llegan a la vez a los teléfonos y a las etiquetas del personal, dirigidos a una zona, un equipo o una persona, a través de nuestra propia capa de radio. No hace falta red móvil, Wi-Fi ni internet.</p></div>
+ <div><h3 data-i18n="cover4.h3.confirmed-by-name">Confirmado por nombre</h3><p data-i18n="cover4.p.each-staff-member">Cada miembro del personal responde con un toque o un botón: enterado, estoy a salvo o necesito ayuda. Antes del plazo, el centro de control lista quién confirmó, a quién no se ha llegado y por qué.</p></div>
+ <div><h3 data-i18n="cover4.h3.help-with-location">HELP con ubicación</h3><p data-i18n="cover4.p.typed-request-for">Una petición de ayuda escrita, colocada en el nodo más cercano, llega al operador y la respuesta del operador vuelve.</p></div>
+ <div><h3 data-i18n="cover4.h3.only-the-site">Solo el recinto puede enviar</h3><p data-i18n="cover4.p.every-order-is">Cada orden se firma cuando tú lo indicas. Los dispositivos rechazan todo lo que el recinto no haya firmado, así que un STOP falso no llega a ninguna parte.</p></div>
+ <div><h3 data-i18n="cover4.h3.record-that-holds">Un registro que se sostiene</h3><p data-i18n="cover4.p.who-was-told">Quién recibió qué, cuándo, y quién respondió. El registro está firmado, tiene detección de manipulaciones, se guarda en el recinto y se puede comprobar sin conexión y sin contactar con nosotros. Está diseñado para apoyar a investigadores, aseguradoras y abogados.</p></div>
+ <div><h3 data-i18n="cover4.h3.keeps-working-through">Sigue funcionando ante fallos</h3><p data-i18n="cover4.p.bench-results-below">Resultados de banco más abajo: un repetidor perdido, un centro de control perdido y un repetidor interferido, y en cada caso la orden se entregó igualmente y la respuesta se contó igualmente.</p></div>
+ <div><h3 data-i18n="cover4.h3.your-team-stays">Tu equipo mantiene el control</h3><p data-i18n="cover4.p.person-always-arms">Una persona siempre arma y pulsa Enviar. Nada sale por sí solo.</p></div>
+ <div><h3 data-i18n="cover4.h3.alongside-what-you">Junto a lo que ya tienes</h3><p data-i18n="cover4.p.radios-keep-their">Las radios conservan sus canales para hablar. El personal aprende una sola acción nueva: un toque o la pulsación de un botón.</p></div>
+ </div>
+ <div class="shots">
+ <figure class="media"><img data-i18n="cover4.img.alt.cover4-control-center" src="/assets/cover4/control-center-2026-11-05.webp" width="1920" height="1080" loading="lazy" alt="Vista general del centro de control de Cover4: un STOP con 16 de 26 confirmados, primero los elementos de seguridad de las personas, estado de la vía y de la red, quién está localizable y una marca de verificación del registro."><figcaption data-i18n="cover4.figcaption.the-control-center">El centro de control, recinto de ejemplo con datos de demostración. Un prototipo de diseño, no el sistema real.</figcaption></figure>
+ <figure class="media phoneshot"><img data-i18n="cover4.img.alt.cover4-crew-app" src="/assets/cover4/phone-stop-ios-2026-11-05.webp" width="598" height="1300" loading="lazy" alt="App de equipo de Cover4 en iPhone: un STOP a pantalla completa con los botones Enterado, Estoy a salvo y Necesito ayuda."><figcaption data-i18n="cover4.figcaption.the-crew-app">La app del equipo, iOS Simulator, STOP de prueba.</figcaption></figure>
+ </div>
+ </div></section>
+
+ <section class="band" id="partners"><div class="wrap">
+ <h2 data-i18n="cover4.h2.for-partner-companies" class="sec-title">Para empresas socias</h2>
+ <p data-i18n="cover4.p.cover4-adds-an" class="lead-line">Cover4 añade una vía de entrega sin conexión bajo tu app. Conservas tu producto, tus usuarios, tu acceso, tu marca y tu contrato.</p>
+ <ul class="facts">
+ <li data-i18n="cover4.li.your-customers-gap"><b>La carencia de tus clientes:</b> cuando fallan la red móvil y el Wi-Fi, tu plataforma no puede decirle a su operador quién recibió la alerta. Cover4 entrega la orden y devuelve una respuesta por nombre de cada persona, con el motivo de cada hueco.</li>
+ <li data-i18n="cover4.li.the-sdk-for"><b>El SDK:</b> para iOS y Android, con la misma forma de API en ambos. Unas 30 líneas de código incorporan Cover4 a nuestra app de personal de ejemplo.</li>
+ <li data-i18n="cover4.li.no-new-accounts"><b>Sin cuentas nuevas:</b> los usuarios se dan de alta con el acceso que ya tienen en tu app.</li>
+ <li data-i18n="cover4.li.four-ways-to"><b>Cuatro formas de trabajar juntos:</b> nosotros aportamos el kit y tu app transporta las alertas; tú incluyes Cover4 en tu contrato; tus dispositivos certificados ejecutan el firmware de Cover4 con licencia; o el recinto aporta dispositivos certificados estándar compatibles.</li>
+ <li data-i18n="cover4.li.stage-the-sdk"><b>Fase:</b> el SDK está probado en emuladores y en nuestro gemelo digital. Todavía no está en una app de un socio ni en teléfonos reales del personal.</li>
+ <li data-i18n="cover4.li.the-ask-60"><b>Lo que pedimos:</b> un piloto de 60 días en uno de los recintos de tus clientes. Criterio de éxito: cada orden respondida por nombre, o marcada con el motivo. Después, un caso de estudio conjunto, basado solo en resultados de campo.</li>
+ </ul>
+ <div class="row"><a data-i18n="cover4.a.email-us-about" class="btn" href="mailto:partners@clubplugins.com?subject=Cover4%20partner">Escríbenos para colaborar</a></div>
+ </div></section>
+
+ <section class="band" id="operators"><div class="wrap">
+ <h2 data-i18n="cover4.h2.for-venue-and" class="sec-title">Para operadores de recintos y campus</h2>
+ <ul class="lines">
+ <li data-i18n="cover4.li.stadiums-arenas-racetracks">Estadios, arenas, circuitos y festivales de varios días.</li>
+ <li data-i18n="cover4.li.campuses-and-large">Campus y grandes eventos al aire libre.</li>
+ <li data-i18n="cover4.li.for-the-people">Para las personas que los mantienen seguros: operaciones, seguridad, médicos, producción y equipos de escenario. Solo alertas al personal: sin alertas públicas ni seguimiento de asistentes.</li>
+ </ul>
+ <h3 data-i18n="cover4.h3.how-we-deliver" style="margin:32px 0 8px;font-size:20px">Cómo lo entregamos</h3>
+ <ol class="steps">
+ <li data-i18n="cover4.li.planning-call-we"><b>Llamada de planificación.</b> Nos sentamos con tus responsables de operaciones y de seguridad y definimos las órdenes que importan: retenciones, evacuaciones, pases de lista y peticiones de ayuda.</li>
+ <li data-i18n="cover4.li.site-survey-and"><b>Visita al recinto y plan de cobertura.</b> Recorremos tu terreno y planificamos la cobertura zona por zona, de modo que cada escenario, entrada, puesto médico y área de producción quede cubierto.</li>
+ <li data-i18n="cover4.li.on-site-range"><b>Prueba de alcance in situ.</b> Probamos en tu recinto antes del evento, con un claro sí o no.</li>
+ <li data-i18n="cover4.li.run-with-your"><b>Operamos con tus equipos.</b> Nuestro equipo está in situ desde el montaje hasta el desmontaje.</li>
+ <li data-i18n="cover4.li.report-afterward-delivery"><b>Un informe después.</b> Tiempos de entrega, cobertura, confirmaciones y los registros en bruto, para que puedas juzgarlo por los números.</li>
+ </ol>
+ <div class="row"><a data-i18n="cover4.a.talk-to-us-2" class="btn alt" href="mailto:partners@clubplugins.com?subject=Cover4%20pilot%202027">Habla con nosotros sobre un piloto en 2027</a></div>
+ </div></section>
+
+ <section class="band" id="where"><div class="wrap">
+ <h2 data-i18n="cover4.h2.where-it-runs" class="sec-title">Dónde funciona</h2>
+ <p data-i18n="cover4.p.your-venue-network" class="lead-line">Primero la red de tu recinto cuando funciona, nuestra propia capa de radio cuando no, con un respaldo en cada salto. El diagrama muestra cada salto y su respaldo.</p>
+ <figure class="fig"><img data-i18n="cover4.img.alt.cover4-link-protocols" src="/assets/cover4/protocols-revC-2026-11-05.webp" width="2400" height="900" loading="lazy" alt="Protocolos de enlace de Cover4, Rev. C: el centro de control se conecta a una pasarela, con una base de respaldo reflejada en su propia pasarela. Hasta tres vías llegan a los nodos por todo el recinto. Los nodos llegan a los teléfonos del equipo por Bluetooth, a los teléfonos sin la app mediante la página local del nodo, y a los dispositivos del personal por radio. Las respuestas vuelven por cualquier vía operativa hasta cualquiera de las dos bases. El cifrado del teléfono figura como en curso." style="width:100%;height:auto;border-radius:10px"><figcaption data-i18n="cover4.figcaption.link-protocols-rev">Protocolos de enlace, Rev. C, 4 de noviembre de 2026. Ilustrativo. Las vías, la base de respaldo, la detección de interferencias y el modo silencioso se probaron en nuestras propias placas, en banco, en octubre de 2026, no en campo. El cifrado entre el teléfono y el nodo está en curso.</figcaption></figure>
+ <figure class="fig" style="margin-top:36px"><img data-i18n="cover4.img.alt.illustrative-cover4-coverage" src="/assets/cover4/grantpark-coverage-revC-2026-11-05.webp" width="2000" height="1250" loading="lazy" alt="Plan de cobertura ilustrativo de Cover4 para la superficie de un festival en Grant Park, Chicago: centro de control y base de respaldo, seis repetidores elevados a lo largo de Columbus Drive, nodos agrupados en escenarios, accesos y puestos médicos, concentradores Wi-Fi y enlaces de vuelta a la base." style="width:100%;height:auto;border-radius:10px"><figcaption data-i18n="cover4.figcaption.an-illustrative-coverage">Un plan de cobertura ilustrativo para un festival de cuatro días en Grant Park, Chicago, Rev. C. No es un estudio del terreno ni un despliegue: una prueba de alcance in situ fija el espaciado real.</figcaption></figure>
+ </div></section>
+
+ <section class="band" id="proof"><div class="wrap">
+ <h2 data-i18n="cover4.h2.measured-so-far" class="sec-title">Medido hasta ahora</h2>
+ <p data-i18n="cover4.p.every-result-carries" class="lead-line">Cada resultado lleva su fase. BENCH son nuestras propias placas y versiones de prueba con uno a tres teléfonos. SIMULATED es nuestro simulador de recinto. Nada de lo que aparece aquí es un resultado de campo.</p>
+ <dl class="spec">
+ <dt data-i18n="cover4.dt.bench-oct-26"><span class="stage">BENCH</span> 26 de octubre</dt><dd data-i18n="cover4.dd.one-stop-end">Un STOP, de principio a fin, en teléfonos que nunca se habían emparejado y con el Wi-Fi apagado: confirmado por nombre en 3,1 a 4,6 segundos, incluido el toque.</dd>
+ <dt data-i18n="cover4.dt.bench-oct-29"><span class="stage">BENCH</span> 29 de octubre</dt><dd data-i18n="cover4.dd.relay-died-right">Un repetidor se cayó justo después de recibir una respuesta. Otro repetidor la entregó, confirmada por nombre a los 16 segundos.</dd>
+ <dt data-i18n="cover4.dt.bench-oct-29-2"><span class="stage">BENCH</span> 29 de octubre</dt><dd data-i18n="cover4.dd.the-primary-control">El centro de control principal se apagó en plena alerta. El respaldo tomó el relevo en 15 segundos y reenvió la alerta a las 5 personas que aún no habían confirmado.</dd>
+ <dt data-i18n="cover4.dt.bench-oct-29-3"><span class="stage">BENCH</span> 29 de octubre</dt><dd data-i18n="cover4.dd.bench-jammer-was">Un inhibidor de banco se detectó en segundos, a 73 a 79 dB por encima del nivel de ruido de fondo.</dd>
+ <dt data-i18n="cover4.dt.bench-oct-30"><span class="stage">BENCH</span> 30 de octubre</dt><dd data-i18n="cover4.dd.relay-jammed-until">Un repetidor fue interferido hasta que dejó de retransmitir. La respuesta lo rodeó, confirmada por nombre en 2 segundos. Todos los nodos saltaron por 16 canales a la vez, y un inhibidor de un solo canal no detuvo la malla.</dd>
+ <dt data-i18n="cover4.dt.bench-oct-30-2"><span class="stage">BENCH</span> 30 de octubre</dt><dd data-i18n="cover4.dd.help-with-typed">Un HELP con texto escrito desde un teléfono que nunca se había emparejado, con el Wi-Fi apagado, llegó al operador y la respuesta volvió.</dd>
+ <dt data-i18n="cover4.dt.bench-nov"><span class="stage">BENCH</span> 1 de noviembre</dt><dd data-i18n="cover4.dd.with-the-phone">Con el Bluetooth del teléfono apagado, una etiqueta del personal avisó por sí sola y su confirmación firmada se contó.</dd>
+ <dt data-i18n="cover4.dt.bench-nov-2"><span class="stage">BENCH</span> 3 de noviembre</dt><dd data-i18n="cover4.dd.staff-replies-sent">Respuestas del personal enviadas en franjas de tiempo asignadas: 30 de 30 escuchadas y confirmadas, en dos placas a pocos metros de distancia. Una comprobación de protocolo, no una prueba de alcance.</dd>
+ <dt data-i18n="cover4.dt.simulated-grant-park"><span class="stage">SIMULATED</span> Grant Park</dt><dd data-i18n="cover4.dd.festival-of-100">Un festival de 100.000 personas con 2.500 miembros del personal, cada uno con un nodo, en el extremo más desfavorable de los rangos modelados: nadie que tocó quedó sin contar en 10 de 10 ejecuciones. Del toque al centro de control: mediana de 3,8 segundos, el 99% en menos de 7,1 segundos, el más lento 14,2 segundos. No se simularon las interferencias, la pérdida de la base ni una oleada de evacuación.</dd>
+ <dt><span data-i18n="cover4.span.not-yet-shown" class="stage">NOT YET SHOWN</span></dt><dd data-i18n="cover4.dd.any-field-test">Ninguna prueba de campo ni recorrido del recinto. Una respuesta que llega a una pasarela interferida por la vía rápida de 2,4 GHz (hay una corrección escrita, la nueva prueba está pendiente). Más de tres teléfonos reales a la vez.</dd>
+ </dl>
+ </div></section>
+
+ <section class="band" id="stage"><div class="wrap">
+ <h2 data-i18n="cover4.h2.what-is-built" class="sec-title">Qué está construido y qué no</h2>
+ <dl class="spec">
+ <dt><span data-i18n="cover4.span.built" class="stage">BUILT</span></dt><dd data-i18n="cover4.dd.control-center-with">Centro de control con respaldo, firmware de nodo y de etiqueta del personal, apps para iOS y Android, órdenes firmadas, confirmación por nombre, HELP, pase de lista, escalado, el registro con detección de manipulaciones. Construido como firmware y apps de desarrollo; no desplegado en campo.</dd>
+ <dt><span data-i18n="cover4.span.in-progress" class="stage">IN PROGRESS</span></dt><dd data-i18n="cover4.dd.encryption-on-every">Cifrado en cada enlace entre teléfono y nodo. Hoy cada orden y cada respuesta se firman de extremo a extremo; el cifrado entre teléfono y nodo está en curso, no terminado. Aún no se ha hecho una revisión de seguridad externa.</dd>
+ <dt><span data-i18n="cover4.span.in-build" class="stage">IN BUILD</span></dt><dd data-i18n="cover4.dd.voice-bridge-to">Voz: un puente a las radios existentes del recinto y pulsar para hablar a través de nuestros propios nodos, que superó una primera prueba de banco en dos placas. Todavía sin afirmación de alcance.</dd>
+ <dt><span data-i18n="cover4.span.designed" class="stage">DESIGNED</span></dt><dd data-i18n="cover4.dd.live-video-for">Vídeo en directo para el personal a través de concentradores Wi-Fi del recinto y nodos exteriores con energía solar. Ninguno de los dos está construido.</dd>
+ <dt data-i18n="cover4.dt.radio-rules">Normas de radio</dt><dd data-i18n="cover4.dd.designed-to-fcc">Diseñado conforme a FCC Part 15.247, aún sin certificar. Nuestras placas prototipo no cuentan con autorización de la FCC. El plan es usar dispositivos certificados estándar que ejecuten el firmware de Cover4.</dd>
+ <dt data-i18n="cover4.dt.patents">Patentes</dt><dd data-i18n="cover4.dd.34-provisional-patent">34 solicitudes provisionales de patente en EE. UU. presentadas, entre 21 de octubre y 3 de noviembre de 2026. Ninguna ha sido concedida, y no afirmamos nada sobre la amplitud que tendrá la protección.</dd>
+ </dl>
+ </div></section>
+
+ <section class="band" id="commitments"><div class="wrap">
+ <h2 data-i18n="cover4.h2.our-commitments" class="sec-title">Nuestros compromisos</h2>
+ <ul class="facts">
+ <li data-i18n="cover4.li.staff-alerts-only">Solo alertas al personal. Sin alertas públicas ni seguimiento de asistentes.</li>
+ <li data-i18n="cover4.li.alongside-your-radios">Junto a tus radios, megafonía, pantallas, app y alarma de incendios, nunca en lugar de ellas.</li>
+ <li data-i18n="cover4.li.radio-plan-coordinated">Plan de radio coordinado con tu equipo de RF antes del evento.</li>
+ <li data-i18n="cover4.li.nothing-in-your">Nada en tu ruta de audio o vídeo.</li>
+ <li data-i18n="cover4.li.every-result-on">Cada resultado de esta página lleva su fase: BENCH, SIMULATED, BUILT, IN PROGRESS o DESIGNED.</li>
+ </ul>
+ </div></section>
+
+ <section class="band" id="contact"><div class="wrap">
+ <h2 data-i18n="cover4.h2.talk-to-us" class="sec-title">Habla con nosotros</h2>
+ <p data-i18n="cover4.p.partner-companies-and" class="lead-line">Empresas socias y operadores: basta un correo breve para empezar, y respondemos con una llamada técnica.</p>
+ <div class="row"><a data-i18n="cover4.a.email-partners-clubplugins" class="btn" href="mailto:partners@clubplugins.com?subject=Cover4%20partner">Escribe a partners@clubplugins.com</a></div>
+ </div></section>
+</main>
+<footer class="foot"><div class="wrap">
+ <span data-i18n="cover4.span.2026-clubplugins-llc">© 2026 ClubPlugins LLC</span>
+ <a data-i18n="cover4.a.support-2" href="/es/support/">Soporte</a><a data-i18n="cover4.a.terms" href="/es/terms.html">Términos</a><a data-i18n="cover4.a.privacy" href="/es/privacy.html">Privacidad</a><a data-i18n="cover4.a.support-clubplugins-com" href="mailto:support@clubplugins.com">support@clubplugins.com</a>
+<a data-i18n="es-only.feedback" href="mailto:support@clubplugins.com?subject=Traducci%C3%B3n">¿Ves algo raro en la traducción? Escríbenos</a></div></footer>
+<script src="/assets/site.js"></script>
+</body>
+</html>

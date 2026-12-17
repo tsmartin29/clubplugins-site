@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i18n="spinlist.title">SpinList: trust your USB. Free DJ library and USB prep for Mac</title>
+<meta data-i18n="spinlist.meta.description" name="description" content="SpinList is free DJ library and USB prep for Mac: key, BPM, beat grid, auto cues and energy, sets ordered by energy, and a USB for CDJ and XDJ style players checked before and after every export.">
+<meta data-i18n="spinlist.meta.og-title" property="og:title" content="SpinList: trust your USB">
+<meta data-i18n="spinlist.meta.og-description" property="og:description" content="Key detection 67% exact on 604 GiantSteps clips (rekordbox 59%). USB checked before and after writing. Free DJ library and USB prep for Mac.">
+<meta property="og:image" content="https://clubplugins.com/assets/og-spinlist-2026-10-18.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://clubplugins.com/spinlist/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#191918">
+<link rel="icon" href="/assets/spinlist-icon.png">
+<link rel="apple-touch-icon" href="/assets/icon-512.png">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="alternate" hreflang="en" href="https://clubplugins.com/spinlist/">
+<link rel="alternate" hreflang="es" href="https://clubplugins.com/es/spinlist/">
+<link rel="alternate" hreflang="nl" href="https://clubplugins.com/nl/spinlist/">
+<link rel="alternate" hreflang="it" href="https://clubplugins.com/it/spinlist/">
+<link rel="alternate" hreflang="pt" href="https://clubplugins.com/pt/spinlist/">
+<link rel="alternate" hreflang="x-default" href="https://clubplugins.com/spinlist/">
+<link rel="stylesheet" href="/assets/lang.css">
+<style>
+.bridgediag { display: block; width: 100%; height: auto; max-width: 900px; margin: 4px auto 0; font-family: var(--ui); }
+#bridge .btn.alt[aria-disabled="true"] { opacity: .5; cursor: default; pointer-events: none; }
+#bridge .fine { max-width: 560px; }
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a data-i18n="spinlist.a.clubplugins" class="brand" href="/"><img src="/assets/mark-clean.png" alt="" width="22" height="22">ClubPlugins</a>
+  <div class="lang" role="group" aria-label="Language"><a href="/spinlist/" hreflang="en" lang="en" aria-current="true">EN</a><span aria-hidden="true">|</span><a href="/es/spinlist/" hreflang="es" lang="es">ES</a><span aria-hidden="true">|</span><a href="/nl/spinlist/" hreflang="nl" lang="nl">NL</a><span aria-hidden="true">|</span><a href="/it/spinlist/" hreflang="it" lang="it">IT</a><span aria-hidden="true">|</span><a href="/pt/spinlist/" hreflang="pt" lang="pt">PT</a></div>
+  <nav data-i18n="spinlist.nav.aria-label.products" aria-label="Products"><a data-i18n="spinlist.a.spinlist" href="/spinlist/" aria-current="page">SpinList</a><a data-i18n="spinlist.a.instruments" href="/instruments/">Instruments</a><a data-i18n="spinlist.a.clubmaster" href="/clubmaster/">ClubMaster</a><a data-i18n="spinlist.a.tools" href="/tools/">Tools</a><a href="/cover4/">Partner Companies</a><a data-i18n="spinlist.a.support" href="/support/">Support</a><a data-i18n="spinlist.a.github" href="https://github.com/tsmartin29" rel="me noopener">GitHub</a></nav>
+</div></header>
+
+<main>
+  <section class="band hero"><div class="wrap">
+    <img data-i18n="spinlist.img.alt.spinlist" class="logo" src="/assets/spinlist-logo.png" width="599" height="144" alt="SpinList">
+    <h1 data-i18n="spinlist.h1.trust-your-usb">Trust your USB.<span>Free DJ library and USB prep for Mac.</span></h1>
+    <ul class="lines">
+      <li data-i18n="spinlist.li.key-bpm-beat">Key, BPM, beat grid, auto cues and energy for every track</li>
+      <li data-i18n="spinlist.li.usb-for-cdj">USB for CDJ / XDJ style players, checked before and after writing</li>
+      <li data-i18n="spinlist.li.no-rekordbox-needed">No rekordbox needed: own library, own analysis, own USB export</li>
+      <li data-i18n="spinlist.li.macos-12-apple">macOS 12+ · Apple silicon and Intel · <span data-winbeta-off>Coming for Windows</span><span data-winbeta>Windows 10 and 11 beta</span></li>
+    </ul>
+    <div class="row"><a data-i18n="spinlist.a.download-spinlist-free" class="btn" data-download="spinlist" href="#download">Download SpinList · free</a><a data-i18n="spinlist.a.measured-vs-rekordbox" class="btn alt" href="#measured">Measured vs rekordbox</a><a data-i18n="spinlist.a.windows-beta-hero" data-winbeta class="btn alt" href="#windows">Windows (beta)</a></div>
+    <div class="phonecap">
+      <h2 data-i18n="spinlist.h2.mac-now-coming">Mac now · <span data-winbeta-off>coming for Windows</span><span data-winbeta>Windows in beta</span></h2>
+      <p data-i18n="spinlist.p.we-ll-email">We'll email you the link. Open it on your Mac.</p>
+      <form novalidate data-phonecap="SpinList">
+        <div class="field"><input data-i18n="spinlist.input.placeholder.your-email" type="email" name="email" placeholder="Your email" autocomplete="email" required aria-label="Your email"><button data-i18n="spinlist.button.email-me-the" class="btn" type="submit">Email me the link</button></div>
+        <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="msg" role="status"></p>
+        <p data-i18n="spinlist.p.one-email-with" class="fine">One email with your link, nothing else. No marketing list. <a href="/privacy.html">Privacy</a></p>
+      </form>
+    </div>
+    <div class="laptop"><div class="scr"><div><video data-i18n="spinlist.video.aria-label.spinlist-library-overview" data-loop muted loop playsinline preload="none" poster="/assets/video/spin-library.jpg" width="1440" height="884" aria-label="SpinList library: overview cards for tempo, key and energy above the track list">
+      <source src="/assets/video/spin-library.mp4" type="video/mp4"><source src="/assets/video/spin-library.webm" type="video/webm"></video></div></div><div class="base"></div></div>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <h2 data-i18n="spinlist.h2.what-spinlist-solves" class="sec-title">What SpinList solves</h2>
+    <ol class="covers">
+      <li><span data-i18n="spinlist.span.01">01</span><a data-i18n="spinlist.a.usb-that-fails" href="#usb">A USB that fails at the club after it checked out in rekordbox<small>Checked before and after writing</small></a></li>
+      <li><span data-i18n="spinlist.span.02">02</span><a data-i18n="spinlist.a.unsupported-and-corrupted" href="#health">Unsupported and corrupted files<small>Caught before the gig</small></a></li>
+      <li><span data-i18n="spinlist.span.03">03</span><a data-i18n="spinlist.a.wrong-keys-and" href="#key">Wrong keys and drifting beat grids<small>Key 67% exact · grids judged against the kick</small></a></li>
+      <li><span data-i18n="spinlist.span.04">04</span><a data-i18n="spinlist.a.broken-file-paths" href="#health">Broken file paths and duplicate tracks<small>Relinked and merged, with Undo</small></a></li>
+      <li><span data-i18n="spinlist.span.05">05</span><a data-i18n="spinlist.a.hot-cues-placed" href="#cues">Hot cues placed by hand<small>Auto cues on 8-bar phrases</small></a></li>
+    </ol>
+  </div></section>
+
+  <section class="band ch" id="usb"><div class="wrap">
+    <span data-i18n="spinlist.span.01-usb-checks" class="label">01 · USB checks</span>
+    <p data-i18n="spinlist.p.the-problem-dj" class="problem"><b>The problem</b>A DJ checks everything in rekordbox, and the USB still fails in the club.</p>
+    <h2 data-i18n="spinlist.h2.checked-before-and">Checked before and after writing.<span>Every file present and matching the database.</span></h2>
+    <div class="split">
+      <div class="how">
+        <h3 data-i18n="spinlist.h3.how-it-works">How it works</h3>
+        <ul class="facts">
+          <li data-i18n="spinlist.li.before-writing-blocks"><b>Before writing:</b> blocks APFS, NTFS and read-only drives; flags exFAT for CDJ-2000NXS2 and older and FAT32 with a GUID map; checks free space, path length and illegal characters</li>
+          <li data-i18n="spinlist.li.while-writing-writes"><b>While writing:</b> writes only what changed and backs up the USB's database first, so one click undoes an export</li>
+          <li data-i18n="spinlist.li.after-writing-confirms"><b>After writing:</b> confirms every track in the database is on the USB at the right size, and that the database and analysis files read back</li>
+          <li data-i18n="spinlist.li.deep-verify-reads"><b>Deep verify:</b> reads every file back from the USB, which catches a flaky drive</li>
+          <li data-i18n="spinlist.li.several-usbs-at">Several USBs at once, each verified · auto eject when done · new in 1.1</li>
+        </ul>
+      </div>
+      <figure class="media"><video data-i18n="spinlist.video.aria-label.sending-playlist-to" data-loop muted loop playsinline preload="none" poster="/assets/video/spin-usb.jpg" width="1440" height="884" aria-label="Sending a playlist to the USB, then the verified result">
+        <source src="/assets/video/spin-usb.mp4" type="video/mp4"><source src="/assets/video/spin-usb.webm" type="video/webm"></video></figure>
+    </div>
+  </div></section>
+
+  <section class="band ch" id="sources"><div class="wrap">
+    <span data-i18n="spinlist.span.02-one-library" class="label">02 · One library from every source</span>
+    <h2 data-i18n="spinlist.h2.rekordbox-folders-and">rekordbox, folders and USBs in one library.<span>rekordbox is read, never changed.</span></h2>
+    <div class="split">
+      <div class="how">
+        <h3 data-i18n="spinlist.h3.how-it-works-2">How it works</h3>
+        <ul class="facts">
+          <li data-i18n="spinlist.li.rekordbox-reads-your"><b>rekordbox:</b> reads your rekordbox library (tracks, cues, playlists and analysis) read-only; rekordbox is never changed</li>
+          <li data-i18n="spinlist.li.folders-add-any"><b>Folders:</b> add any folder on your Mac or an external drive, including cloud-synced folders (Dropbox, iCloud Drive, Google Drive); new tracks are analyzed as they come in</li>
+          <li data-i18n="spinlist.li.usbs-shows-what"><b>USBs:</b> shows what's on a USB matched against your library, and can export using the files already on it, without a second copy</li>
+          <li data-i18n="spinlist.li.back-from-the"><b>Back from the players:</b> hot cues, memory cues and loops set on the player, plus play counts and ratings, come back from the USB; you choose per track</li>
+          <li data-i18n="spinlist.li.serato-crates-cues"><b>Serato:</b> crates, cues, loops and grids, new in SpinList 1.1 (<a href="#serato">details</a>)</li>
+          <li data-i18n="spinlist.li.purchases-paste-list"><b>Purchases:</b> paste a list of tracks you bought (CSV or text) to see which are missing from your library</li>
+          <li data-i18n="spinlist.li.audio-files-are">Audio files are never modified · everything stays on your Mac</li>
+        </ul>
+      </div>
+      <figure class="media"><video data-i18n="spinlist.video.aria-label.adding-folder-of" data-loop muted loop playsinline preload="none" poster="/assets/video/spin-sources.jpg" width="1440" height="884" aria-label="Adding a folder of new music: the tracks are added and analyzed, then shown in Recently added">
+        <source src="/assets/video/spin-sources.mp4" type="video/mp4"><source src="/assets/video/spin-sources.webm" type="video/webm"></video></figure>
+    </div>
+    <div class="errshots" style="margin-top:40px">
+      <figure><div class="media" style="margin:0"><video data-i18n="spinlist.video.aria-label.what-is-on" data-loop muted loop playsinline preload="none" poster="/assets/video/spin-drive.jpg" width="1440" height="884" aria-label="What is on the USB, each track matched against the library">
+        <source src="/assets/video/spin-drive.mp4" type="video/mp4"><source src="/assets/video/spin-drive.webm" type="video/webm"></video></div><figcaption data-i18n="spinlist.figcaption.what-on-the">What's on the USB, matched against your library</figcaption></figure>
+    </div>
+  </div></section>
+
+  <section class="band ch" id="serato"><div class="wrap">
+    <span data-i18n="spinlist.span.import-from-serato" class="label">Import from Serato · new in SpinList 1.1</span>
+    <p data-i18n="spinlist.p.the-problem-dj-2" class="problem"><b>The problem</b>A DJ moves from Serato to CDJs, and the hot cues, colors, crates and beat grids don't come across.</p>
+    <h2 data-i18n="spinlist.h2.import-from-serato">Import from Serato</h2>
+    <div class="cols two" style="margin-top:36px">
+      <div class="how">
+        <h3 data-i18n="spinlist.h3.what-comes-across">What comes across</h3>
+        <ul class="facts">
+          <li data-i18n="spinlist.li.the-serato-library">The Serato library in ~/Music/_Serato_ and the _Serato_ folder on every drive</li>
+          <li data-i18n="spinlist.li.crates-nested-crates">Crates, nested crates (as folders) and smart crates</li>
+          <li data-i18n="spinlist.li.hot-cues-18">Hot cues 1–8 with their names and colors, matched to CDJ colors</li>
+          <li data-i18n="spinlist.li.saved-loops-as">Saved loops, as CDJ loops</li>
+          <li data-i18n="spinlist.li.serato-beat-grids">Serato beat grids, including tempo changes · BPM and key</li>
+          <li data-i18n="spinlist.li.each-track-serato">Each track's Serato Date Added</li>
+          <li data-i18n="spinlist.li.40-000-tracks">40,000 tracks in about 10 seconds (our test library)</li>
+        </ul>
+      </div>
+      <div class="how">
+        <h3 data-i18n="spinlist.h3.how-it-works-3">How it works</h3>
+        <ul class="facts">
+          <li data-i18n="spinlist.li.your-serato-grids">Your Serato grids and cues are kept as they are; SpinList's own analysis only fills the gaps</li>
+          <li data-i18n="spinlist.li.serato-files-and">Serato's files and your music are never written to</li>
+          <li data-i18n="spinlist.li.importing-again-adds">Importing again adds no duplicates</li>
+          <li data-i18n="spinlist.li.then-export-to">Then export to a USB for CDJs as usual, with every check described above</li>
+          <li data-i18n="spinlist.li.not-carried-over"><b>Not carried over</b> (no CDJ equivalent): Flips, Serato gain, grid lock</li>
+        </ul>
+      </div>
+    </div>
+    <figure class="media fig"><img data-i18n="spinlist.img.alt.spinlist-imported-from" src="/assets/new/spin-serato-imported.jpg" width="2160" height="1326" loading="lazy" alt="SpinList's Imported from Serato summary: 24 new tracks, 6 crates, 2 smart crates, 148 hot cues, 7 saved loops, 23 beat grids">
+      <figcaption data-i18n="spinlist.figcaption.spinlist-development-build">SpinList 1.1 development build, October 19, 2026, after importing a test Serato library made from copies of our own tracks.</figcaption></figure>
+    <p data-i18n="spinlist.p.serato-is-trademark" class="tmnote">Serato is a trademark of Serato Audio Research Limited. rekordbox, CDJ and XDJ are trademarks of AlphaTheta Corporation. SpinList isn't affiliated with or endorsed by either company.</p>
+  </div></section>
+
+  <section class="band ch" id="bridge"><div class="wrap">
+    <span data-i18n="spinlist.span.universal-bridge-early" class="label">Universal bridge · early access</span>
+    <h2 data-i18n="spinlist.h2.universal-bridge">Universal bridge.<span>Move your cues, loops, grids and crates between Serato, rekordbox and CDJs.</span></h2>
+    <p data-i18n="spinlist.p.non-destructive-your" class="lead-line">Non-destructive: your library is always backed up first, and any conflict is shown for you to decide &mdash; never overwritten.</p>
+    <svg class="bridgediag" viewBox="0 0 1040 300" role="img" aria-labelledby="brgttl brgdsc" xmlns="http://www.w3.org/2000/svg">
+      <title id="brgttl" data-i18n="spinlist.svg.title.bridge">SpinList bridges Serato and rekordbox out to a CDJ USB, backing up first</title>
+      <desc id="brgdsc" data-i18n="spinlist.svg.desc.bridge">Serato and rekordbox feed into SpinList, which takes a backup and then writes a CDJ USB. Writing changes back into your library is a later, gated step.</desc>
+      <defs>
+        <marker id="ba" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </marker>
+      </defs>
+      <g fill="var(--card)" stroke="var(--line)" stroke-width="1.3">
+        <rect x="40" y="58" width="200" height="72" rx="14"/>
+        <rect x="40" y="170" width="200" height="72" rx="14"/>
+        <rect x="760" y="114" width="236" height="72" rx="14"/>
+      </g>
+      <rect x="410" y="96" width="220" height="108" rx="16" fill="var(--accent)"/>
+      <g text-anchor="middle" font-weight="600">
+        <text x="140" y="92" fill="var(--fg)" font-size="17">Serato</text>
+        <text x="140" y="204" fill="var(--fg)" font-size="17">rekordbox</text>
+        <text x="520" y="142" fill="var(--accent-ink)" font-size="19">SpinList</text>
+        <text x="878" y="148" fill="var(--fg)" font-size="17">CDJ USB</text>
+      </g>
+      <g text-anchor="middle">
+        <text x="140" y="112" fill="var(--fg2)" font-size="12.5" data-i18n="spinlist.svg.t.source">source</text>
+        <text x="140" y="224" fill="var(--fg2)" font-size="12.5" data-i18n="spinlist.svg.t.source2">source</text>
+        <text x="520" y="166" fill="var(--accent-ink)" font-size="12.5" opacity="0.85" data-i18n="spinlist.svg.t.backup">backs up first</text>
+        <text x="878" y="168" fill="var(--fg2)" font-size="12.5" data-i18n="spinlist.svg.t.verified">checked before &amp; after</text>
+      </g>
+      <g stroke="var(--fg2)" stroke-width="1.6" fill="none">
+        <path d="M240 94 C 330 94, 330 140, 406 140" marker-end="url(#ba)"/>
+        <path d="M240 206 C 330 206, 330 150, 406 150" marker-end="url(#ba)"/>
+      </g>
+      <path d="M630 142 L 756 148" stroke="var(--accent)" stroke-width="2.2" fill="none" marker-end="url(#ba)"/>
+      <text x="693" y="130" fill="var(--fg)" font-size="12.5" font-weight="600" text-anchor="middle" data-i18n="spinlist.svg.t.forward">Make a CDJ USB</text>
+      <path d="M760 176 C 690 210, 630 210, 630 190" stroke="var(--fg3)" stroke-width="1.5" fill="none" stroke-dasharray="5 6" marker-end="url(#ba)"/>
+      <text x="694" y="238" fill="var(--fg3)" font-size="12" text-anchor="middle" data-i18n="spinlist.svg.t.writeback">write-back &middot; after validation</text>
+    </svg>
+    <div class="split">
+      <div class="how">
+        <h3 data-i18n="spinlist.h3.what-it-moves">What it moves</h3>
+        <ul class="facts">
+          <li data-i18n="spinlist.li.hot-cues-memory-bridge">Hot cues, memory cues and saved loops</li>
+          <li data-i18n="spinlist.li.beat-grids-bpm-key">Beat grids, BPM and the track key</li>
+          <li data-i18n="spinlist.li.crates-playlists-folders">Crates, playlists and folders</li>
+          <li data-i18n="spinlist.li.make-cdj-usb-free"><b>Make a CDJ USB</b> at the end &mdash; verified before and after writing, free like all of SpinList's export</li>
+        </ul>
+        <h3 data-i18n="spinlist.h3.non-destructive-always">Non-destructive, always</h3>
+        <ul class="facts">
+          <li data-i18n="spinlist.li.snapshot-before-moves">A snapshot of your library before anything moves, with one-click undo</li>
+          <li data-i18n="spinlist.li.conflicts-shown-side">Conflicts are shown side by side; nothing is overwritten without you</li>
+          <li data-i18n="spinlist.li.serato-rekordbox-read">Your Serato, rekordbox and audio files are read, never written to</li>
+        </ul>
+      </div>
+      <div class="how">
+        <h3 data-i18n="spinlist.h3.where-it-stands-bridge">Where it stands</h3>
+        <ul class="facts">
+          <li data-i18n="spinlist.li.final-on-deck"><b>In final on-deck validation now.</b> The last step is a check on real CDJ hardware.</li>
+          <li data-i18n="spinlist.li.forward-only-today">Today it goes one way, out to a CDJ USB. Writing changes back into your library stays off until the hardware check passes: a stick that needs a tweak is easy to redo, a changed library isn't.</li>
+          <li data-i18n="spinlist.li.grid-strength-measured">The grid itself is a strength, judged against each track's own kick &mdash; see <a href="#measured">Measured</a>.</li>
+        </ul>
+        <!-- TODO (owner): wire to the PROTECTED/SIGNED bridge-on build. Add CONFIG.downloads["spinlist-bridge"] in assets/site.js and remove aria-disabled below once that build exists and the real-CDJ deck test passes. Do not point at a raw/unsigned dump. -->
+        <div class="row" style="margin-top:8px"><a data-i18n="spinlist.a.make-cdj-usb-bridge" class="btn alt" href="#bridge" data-download="spinlist-bridge" aria-disabled="true">Make a CDJ USB &middot; opens after on-deck validation</a></div>
+        <p data-i18n="spinlist.p.early-access-build" class="fine">Early-access build, off by default. We'd rather be late than wrong at the club.</p>
+      </div>
+    </div>
+    <p data-i18n="spinlist.p.serato-trademark-bridge" class="tmnote">Serato is a trademark of Serato Audio Research Limited. rekordbox and CDJ are trademarks of AlphaTheta Corporation. SpinList isn't affiliated with or endorsed by either company.</p>
+  </div></section>
+
+  <section class="band ch" id="health"><div class="wrap">
+    <span data-i18n="spinlist.span.03-library-and" class="label">03 · Library and USB health</span>
+    <p data-i18n="spinlist.p.the-problem-dj-3" class="problem"><b>The problem</b>A DJ's library has broken file paths and duplicate tracks, and the USB has unsupported or corrupted files on it.</p>
+    <h2 data-i18n="spinlist.h2.player-errors-8302">Player errors E-8302 and E-8305, caught before the gig.<span>Every fix verified, with undo.</span></h2>
+    <div class="errshots">
+      <figure><img data-i18n="spinlist.img.alt.cdj-3000-screen" src="/assets/errors/cdj3000-e8302.jpg" width="1200" height="720" loading="lazy" alt="CDJ-3000 screen showing E-8302: CANNOT PLAY TRACK"><figcaption data-i18n="spinlist.figcaption.8302-on-cdj">E-8302 on a CDJ-3000</figcaption></figure>
+      <figure><img data-i18n="spinlist.img.alt.cdj-2000nxs-screen" src="/assets/errors/cdj2000nxs-e8305.jpg" width="1200" height="720" loading="lazy" alt="CDJ-2000NXS screen showing 'CDJ does not decode this file format' and E-8305: UNSUPPORTED FILE FORMAT"><figcaption data-i18n="spinlist.figcaption.8305-on-cdj">E-8305 on a CDJ-2000NXS</figcaption></figure>
+    </div>
+    <table class="vs errmap">
+      <thead><tr><th data-i18n="spinlist.th.player-error" scope="col">Player error</th><th data-i18n="spinlist.th.what-it-means" scope="col">What it means (AlphaTheta)</th><th data-i18n="spinlist.th.what-spinlist-checks" scope="col">What SpinList checks</th></tr></thead>
+      <tbody>
+        <tr><th data-i18n="spinlist.th.8302-cannot-play" scope="row">E-8302<br>Cannot play track</th><td data-i18n="spinlist.td.the-track-file">The track file can't be read correctly; it may be corrupted</td><td data-i18n="spinlist.td.missing-and-zero" class="y">Missing and zero-byte files before export · every file confirmed on the USB after export · Deep verify reads every file back</td></tr>
+        <tr><th data-i18n="spinlist.th.8304-8305-unsupported" scope="row">E-8304 / E-8305<br>Unsupported file format</th><td data-i18n="spinlist.td.the-player-can">The player can't play that file's format</td><td data-i18n="spinlist.td.flags-formats-only" class="y">Flags formats only newer players read · Max Compatibility writes FLAC, ALAC and high-resolution files as WAV for older players</td></tr>
+      </tbody>
+    </table>
+    <div class="split" style="margin-top:48px">
+      <div class="how">
+        <h3 data-i18n="spinlist.h3.how-it-works-4">How it works</h3>
+        <ul class="facts">
+          <li data-i18n="spinlist.li.duplicates-same-artist"><b>Duplicates:</b> same artist, same full title including the mix name, and the same length; merging keeps the best copy and moves its cues, playlists and ratings</li>
+          <li data-i18n="spinlist.li.broken-paths-finds"><b>Broken paths:</b> finds files that moved and relinks them</li>
+          <li data-i18n="spinlist.li.empty-files-zero"><b>Empty files:</b> zero-byte files found and moved to the Trash</li>
+          <li data-i18n="spinlist.li.gaps-tracks-without"><b>Gaps:</b> tracks without key or energy, playlist tracks without cues</li>
+          <li data-i18n="spinlist.li.every-fix-snapshot"><b>Every fix:</b> a snapshot first, a checklist after (nothing lost, playlists intact, no audio touched), logged, and undoable</li>
+        </ul>
+      </div>
+      <figure class="media"><video data-i18n="spinlist.video.aria-label.library-health-duplicates" data-loop muted loop playsinline preload="none" poster="/assets/video/spin-health.jpg" width="1440" height="884" aria-label="Library health: duplicates merged, then the verification checklist">
+        <source src="/assets/video/spin-health.mp4" type="video/mp4"><source src="/assets/video/spin-health.webm" type="video/webm"></video></figure>
+    </div>
+    <p data-i18n="spinlist.p.error-meanings-paraphrased" class="tmnote">Error meanings paraphrased from the AlphaTheta Help Center (CDJ-3000 error messages), checked October 18, 2026. Photos posted by DJs on the Pioneer DJ community forum (March 20, 2016 and September 24, 2020). CDJ, rekordbox and Pioneer DJ are trademarks of AlphaTheta Corporation; ClubPlugins is not affiliated with AlphaTheta.</p>
+  </div></section>
+
+  <section class="band ch" id="key"><div class="wrap">
+    <span data-i18n="spinlist.span.04-key-and" class="label">04 · Key and beat grid detection</span>
+    <p data-i18n="spinlist.p.the-problem-dj-4" class="problem"><b>The problem</b>A DJ's software gets keys and beat grids wrong.</p>
+    <h2 data-i18n="spinlist.h2.key-detection-67">Key detection: 67% exact.<span>rekordbox: 59%.</span></h2>
+    <div class="split">
+      <div class="how">
+        <h3 data-i18n="spinlist.h3.how-key-detection">How key detection works</h3>
+        <ul class="facts">
+          <li data-i18n="spinlist.li.an-ensemble-of">An ensemble of small neural networks reads the audio, and they vote on the key</li>
+          <li data-i18n="spinlist.li.tested-on-604">Tested on 604 human-labeled dance-music clips (GiantSteps Key) not used in training: 67.4% exact, rekordbox 58.8%</li>
+          <li data-i18n="spinlist.li.safe-to-mix">Safe to mix (exact, one Camelot step or relative key): 81.3%, rekordbox 73.3%</li>
+          <li data-i18n="spinlist.li.beyond-dance-music">Beyond dance music: 67.5% exact on 837 clips across 9 genres (GTZAN)</li>
+        </ul>
+        <h3 data-i18n="spinlist.h3.how-the-beat">How the beat grid works</h3>
+        <ul class="facts">
+          <li data-i18n="spinlist.li.tempo-family-the"><b>Tempo family:</b> the first tempo estimate is checked against half, double and other related tempos, so drum &amp; bass isn't read at 116 or 88</li>
+          <li data-i18n="spinlist.li.half-beat-check"><b>Half-beat check:</b> weighs the kick against off-beat hi-hats and basslines so the grid doesn't land half a beat out</li>
+          <li data-i18n="spinlist.li.on-the-kick"><b>On the kick:</b> beats sit where the kick starts to rise, not at its loudest point</li>
+          <li data-i18n="spinlist.li.tempo-bpm-rounded"><b>Tempo:</b> BPM rounded to the nearest 0.5, and the grid built at that exact tempo; if a track speeds up or slows down, the grid follows (new in 1.1)</li>
+          <li data-i18n="spinlist.li.grid-check-measures"><b>Grid check:</b> measures any stored grid against the kick (offset, drift, tempo, downbeat) and fixes it in one click, with undo</li>
+        </ul>
+      </div>
+      <figure class="media"><video data-i18n="spinlist.video.aria-label.grid-check-measuring" data-loop muted loop playsinline preload="none" poster="/assets/video/spin-gridcheck.jpg" width="1440" height="884" aria-label="Grid check measuring every track's beat grid against the kick drum">
+        <source src="/assets/video/spin-gridcheck.mp4" type="video/mp4"><source src="/assets/video/spin-gridcheck.webm" type="video/webm"></video></figure>
+    </div>
+    <div class="errshots" style="margin-top:40px">
+      <figure><div class="media" style="margin:0"><video data-i18n="spinlist.video.aria-label.stepping-through-tracks" data-loop muted loop playsinline preload="none" poster="/assets/video/spin-tracks.jpg" width="1440" height="884" aria-label="Stepping through tracks: key, tempo, auto cues and mixes-well-with matches">
+        <source src="/assets/video/spin-tracks.mp4" type="video/mp4"><source src="/assets/video/spin-tracks.webm" type="video/webm"></video></div><figcaption data-i18n="spinlist.figcaption.key-tempo-and">Key, tempo and mixes-well-with on every track</figcaption></figure>
+    </div>
+  </div></section>
+
+  <section class="band ch" id="newgrid"><div class="wrap">
+    <span data-i18n="spinlist.span.new-beat-grid" class="label">New beat-grid detection · out now in SpinList 1.2, a free update</span>
+    <p data-i18n="spinlist.p.the-problem-dj-5" class="problem"><b>The problem</b>A DJ's beat grid drifts after a breakdown and has to be fixed by hand.</p>
+    <h2 data-i18n="spinlist.h2.new-beat-grid">New beat-grid detection</h2>
+    <div class="cols two" style="margin-top:36px">
+      <div class="how">
+        <h3 data-i18n="spinlist.h3.what-it-does">What it does</h3>
+        <ul class="facts">
+          <li data-i18n="spinlist.li.finds-beat-of">Finds beat 1 of the bar</li>
+          <li data-i18n="spinlist.li.places-the-grid">Places the grid on the kick</li>
+          <li data-i18n="spinlist.li.follows-tempo-changes">Follows tempo changes, and keeps a steady grid on steady tracks</li>
+          <li data-i18n="spinlist.li.checks-each-track">Checks each track with more than one method and keeps the most confident result</li>
+          <li data-i18n="spinlist.li.adds-neural-network">Adds a neural-network beat and downbeat detector (Beat This!, published by Johannes Kepler University Linz under the MIT license), combined with SpinList&#8217;s own kick lock and tempo checks</li>
+        </ul>
+      </div>
+      <div class="how">
+        <h3 data-i18n="spinlist.h3.measured-so-far">Measured so far</h3>
+        <ul class="facts">
+          <li data-i18n="spinlist.li.judged-against-each">Judged against each track's own kick drum, not against another app's grid</li>
+          <li data-i18n="spinlist.li.your-existing-grids">Your existing grids stay as they are until you choose Upgrade grids to the new engine; grids you edited are never changed, and the upgrade can be undone</li>
+        </ul>
+      </div>
+    </div>
+    <p data-i18n="spinlist.p.out-now-in" class="tmnote">Out now in SpinList 1.2, a free update. rekordbox is a trademark of AlphaTheta Corporation; SpinList isn't affiliated with or endorsed by AlphaTheta.</p>
+  </div></section>
+
+  <section class="band ch" id="cues"><div class="wrap">
+    <span data-i18n="spinlist.span.05-auto-cues" class="label">05 · Auto cues and energy</span>
+    <p data-i18n="spinlist.p.the-problem-dj-6" class="problem"><b>The problem</b>A DJ places every hot cue by hand.</p>
+    <h2 data-i18n="spinlist.h2.auto-cues-ah">Auto cues A–H on 8-bar phrases.<span>Energy rated 1–10 against your own library.</span></h2>
+    <div class="split">
+      <div class="how">
+        <h3 data-i18n="spinlist.h3.how-auto-cues">How auto cues work</h3>
+        <ul class="facts">
+          <li data-i18n="spinlist.li.reads-bass-mid">Reads bass, mid and high energy on every beat</li>
+          <li data-i18n="spinlist.li.finds-where-the">Finds where the bass comes in and drops out, and where the energy builds</li>
+          <li data-i18n="spinlist.li.snaps-each-moment">Snaps each moment to 8-bar phrases on downbeats</li>
+          <li data-i18n="spinlist.li.start-groove-breakdown">A Start · B Groove · C Breakdown · D Build · E Drop · F Peak · G Outro · H End, plus a memory cue at every section</li>
+          <li data-i18n="spinlist.li.cue-lands-only">A cue lands only where the track has that section; hot cues you set yourself are never touched</li>
+        </ul>
+        <h3 data-i18n="spinlist.h3.how-energy-works">How energy works</h3>
+        <ul class="facts">
+          <li data-i18n="spinlist.li.measured-on-each">Measured on each track's full-on sections, not its first minute: intensity, bass drive, drum density, brightness, loudness and tempo</li>
+          <li data-i18n="spinlist.li.ranked-against-your">Ranked against your own library and spread across 1–10, so a library of bangers can hold many 8s and 9s</li>
+          <li data-i18n="spinlist.li.ratings-you-set">Ratings you set by hand are kept · sets can be ordered by energy</li>
+        </ul>
+      </div>
+      <figure class="media"><video data-i18n="spinlist.video.aria-label.auto-cue-placing" data-loop muted loop playsinline preload="none" poster="/assets/video/spin-cues.jpg" width="1180" height="272" aria-label="Auto-cue placing cues A to H on a track's sections">
+        <source src="/assets/video/spin-cues.mp4" type="video/mp4"><source src="/assets/video/spin-cues.webm" type="video/webm"></video></figure>
+    </div>
+    <div class="errshots" style="margin-top:40px">
+      <figure><div class="media" style="margin:0"><video data-i18n="spinlist.video.aria-label.rate-energy-energy" data-loop muted loop playsinline preload="none" poster="/assets/video/spin-energy.jpg" width="1440" height="884" aria-label="Rate energy: energy ratings fill in across the library">
+        <source src="/assets/video/spin-energy.mp4" type="video/mp4"><source src="/assets/video/spin-energy.webm" type="video/webm"></video></div><figcaption data-i18n="spinlist.figcaption.rate-energy-ratings">Rate energy: ratings fill in across the library</figcaption></figure>
+    </div>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <h2 data-i18n="spinlist.h2.also-in-spinlist" class="sec-title">Also in SpinList</h2>
+    <div class="tiles3">
+      <div><h3 data-i18n="spinlist.h3.set-ordering-by">Set ordering by energy</h3><p data-i18n="spinlist.p.warm-up-to">Warm-up to peak, rough transitions flagged</p><figure class="media"><video data-i18n="spinlist.video.aria-label.playlist-re-ordered" data-loop muted loop playsinline preload="none" poster="/assets/video/spin-sets.jpg" width="1440" height="884" aria-label="A playlist re-ordered from warm-up to peak">
+      <source src="/assets/video/spin-sets.mp4" type="video/mp4"><source src="/assets/video/spin-sets.webm" type="video/webm"></video></figure></div>
+      <div><h3 data-i18n="spinlist.h3.cues-back-from">Cues back from the USB</h3><p data-i18n="spinlist.p.hot-cues-memory">Hot cues, memory cues and loops set on the player</p><figure class="media"><video data-i18n="spinlist.video.aria-label.cues-from-the" data-loop muted loop playsinline preload="none" poster="/assets/video/spin-pullback.jpg" width="1440" height="884" aria-label="Cues from the USB compared with the library">
+      <source src="/assets/video/spin-pullback.mp4" type="video/mp4"><source src="/assets/video/spin-pullback.webm" type="video/webm"></video></figure></div>
+      <div><h3 data-i18n="spinlist.h3.player-menu-and">Player menu and DJ name</h3><p data-i18n="spinlist.p.browse-categories-order">Browse categories, order and sort, set on the Mac</p><figure class="media"><video data-i18n="spinlist.video.aria-label.export-settings-player" data-loop muted loop playsinline preload="none" poster="/assets/video/spin-menu.jpg" width="1440" height="884" aria-label="Export settings: player menu categories and the DJ name field">
+      <source src="/assets/video/spin-menu.mp4" type="video/mp4"><source src="/assets/video/spin-menu.webm" type="video/webm"></video></figure></div>
+    </div>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <h2 data-i18n="spinlist.h2.extras" class="sec-title">Extras</h2>
+    <div class="extras">
+      <div><h3 data-i18n="spinlist.h3.purchases">Purchases</h3><p data-i18n="spinlist.p.paste-bought-tracks">Paste a bought-tracks list (CSV / text): missing, owned, different mix</p></div>
+      <div><h3 data-i18n="spinlist.h3.smart-playlists">Smart playlists</h3><p data-i18n="spinlist.p.any-field-compatible">Any field, compatible key, BPM range, tags, date added</p></div>
+      <div><h3 data-i18n="spinlist.h3.song-browser">Song browser</h3><p data-i18n="spinlist.p.beside-the-playlist">Beside the playlist, with a key-match filter</p></div>
+      <div><h3 data-i18n="spinlist.h3.mixes-well-with">Mixes well with</h3><p data-i18n="spinlist.p.key-bpm-and">Key, BPM and energy matches, each with a reason</p></div>
+      <div><h3 data-i18n="spinlist.h3.relink">Relink</h3><p data-i18n="spinlist.p.finds-files-that">Finds files that moved</p></div>
+      <div><h3 data-i18n="spinlist.h3.search-your-usb">Search your USB</h3><p data-i18n="spinlist.p.look-up-what">Look up what's already on the USB</p></div>
+      <div><h3 data-i18n="spinlist.h3.drag-to-the">Drag to the drive</h3><p data-i18n="spinlist.p.drop-songs-or">Drop songs or playlists onto the USB to add them</p></div>
+      <div><h3 data-i18n="spinlist.h3.junk-files">Junk files</h3><p data-i18n="spinlist.p.removes-macos-files">Removes macOS "._" files from the USB</p></div>
+      <div><h3 data-i18n="spinlist.h3.deep-verify">Deep verify</h3><p data-i18n="spinlist.p.every-file-on">Every file on the USB read back</p></div>
+      <div><h3 data-i18n="spinlist.h3.player-dock">Player dock</h3><p data-i18n="spinlist.p.waveform-hot-cues">Waveform, hot cues, Space to preview · compact player (M)</p></div>
+      <div><h3 data-i18n="spinlist.h3.rekordbox-import">rekordbox import</h3><p data-i18n="spinlist.p.tracks-cues-playlists">Tracks, cues, playlists, waveforms · rekordbox itself never modified</p></div>
+      <div><h3 data-i18n="spinlist.h3.updates">Updates</h3><p data-i18n="spinlist.p.daily-check-can">Daily check (can be switched off) · old versions moved to Trash</p></div>
+    </div>
+  </div></section>
+
+  <section class="band" id="features"><div class="wrap">
+    <h2 data-i18n="spinlist.h2.all-features" class="sec-title">All features</h2>
+    <div class="feat">
+      <div><h3 data-i18n="spinlist.h3.import">Import</h3><ul class="facts">
+        <li data-i18n="spinlist.li.rekordbox-library-tracks">rekordbox library: tracks, cues, playlists, waveforms</li>
+        <li data-i18n="spinlist.li.rekordbox-itself-never">rekordbox itself never modified</li>
+        <li data-i18n="spinlist.li.add-music-folders">Add music folders</li>
+        <li data-i18n="spinlist.li.audio-files-never">Audio files never modified or deleted</li>
+      </ul></div>
+      <div><h3 data-i18n="spinlist.h3.analysis">Analysis</h3><ul class="facts">
+        <li data-i18n="spinlist.li.key-neural-detector">Key: neural detector, 7 networks voting</li>
+        <li data-i18n="spinlist.li.bpm-rounded-to">BPM rounded to the nearest 0.5, and the grid built at that exact tempo</li>
+        <li data-i18n="spinlist.li.beat-grid-plus">Beat grid, plus the extended grid newer CDJs use</li>
+        <li data-i18n="spinlist.li.energy-110-rated">Energy 1–10, rated on each track's full-on sections</li>
+        <li data-i18n="spinlist.li.auto-cues-ah">Auto cues A–H on 8-bar phrases: start, groove, breakdown, build, drop, peak, outro, end</li>
+        <li data-i18n="spinlist.li.memory-cue-at">Memory cue at every section boundary</li>
+        <li data-i18n="spinlist.li.cdj-band-waveforms">CDJ 3-Band waveforms</li>
+        <li data-i18n="spinlist.li.mp3-and-aac">MP3 and AAC timed the way the CDJ decodes them, so cues and grids land where the player plays them</li>
+        <li data-i18n="spinlist.li.grid-check-offset">Grid check: offset, drift and tempo against the kick</li>
+        <li data-i18n="spinlist.li.grid-follows-tempo">Grid follows tempo changes inside a track (ramps and sudden changes) · new in 1.1</li>
+        <li data-i18n="spinlist.li.rekordbox-imported-analysis">rekordbox-imported analysis kept as-is</li>
+        <li data-i18n="spinlist.li.background-re-analysis">Background re-analysis after updates</li>
+      </ul></div>
+      <div><h3 data-i18n="spinlist.h3.library">Library</h3><ul class="facts">
+        <li data-i18n="spinlist.li.instant-search-sort">Instant search · sort any column · multi-select</li>
+        <li data-i18n="spinlist.li.drag-to-playlists">Drag to playlists, drag to reorder</li>
+        <li data-i18n="spinlist.li.ratings-colors-tags">Ratings, colors, tags, inline metadata</li>
+        <li data-i18n="spinlist.li.hot-cue-editing">Hot-cue editing on the waveform, keys 1–8</li>
+        <li data-i18n="spinlist.li.song-browser-beside">Song browser beside the playlist, key-match filter</li>
+        <li data-i18n="spinlist.li.smart-playlists-any">Smart playlists: any field, compatible key, BPM range, tags, date added</li>
+        <li data-i18n="spinlist.li.views-recently-added">Views: recently added, needs analysis, needs energy, duplicates, missing files</li>
+        <li data-i18n="spinlist.li.purchases-paste-bought">Purchases: paste a bought-tracks list (CSV / text) → missing, owned, different mix</li>
+      </ul></div>
+      <div><h3 data-i18n="spinlist.h3.sets">Sets</h3><ul class="facts">
+        <li data-i18n="spinlist.li.mixes-well-with">Mixes well with: key, BPM, energy, with a reason</li>
+        <li data-i18n="spinlist.li.auto-sequence-playlist">Auto-sequence a playlist</li>
+        <li data-i18n="spinlist.li.energy-curve">Energy curve</li>
+        <li data-i18n="spinlist.li.build-set-from">Build a set from suggestions</li>
+        <li data-i18n="spinlist.li.re-organize-setlist">Re-organize setlist: Camelot-compatible transitions, small tempo steps, half / double time</li>
+        <li data-i18n="spinlist.li.energy-shapes-club">Energy shapes: club arc, steady build, waves, held</li>
+        <li data-i18n="spinlist.li.no-back-to">No back-to-back artist</li>
+      </ul></div>
+      <div><h3 data-i18n="spinlist.h3.library-health">Library health</h3><ul class="facts">
+        <li data-i18n="spinlist.li.delete-empty-files">Delete empty files (to Trash)</li>
+        <li data-i18n="spinlist.li.merge-duplicates-strict">Merge duplicates: strict match, keeps the best copy, moves cues / playlists / ratings</li>
+        <li data-i18n="spinlist.li.relink-moved-files">Relink moved files</li>
+        <li data-i18n="spinlist.li.bulk-energy-rating">Bulk energy rating</li>
+        <li data-i18n="spinlist.li.snapshot-before-every">Snapshot before every fix · every fix verified and logged</li>
+        <li data-i18n="spinlist.li.delete-from-library">Delete from library with Undo (last 20)</li>
+      </ul></div>
+      <div><h3 data-i18n="spinlist.h3.usb-export">USB export</h3><ul class="facts">
+        <li data-i18n="spinlist.li.writes-the-standard">Writes the standard rekordbox database (export.pdb) that every CDJ reads</li>
+        <li data-i18n="spinlist.li.also-writes-the">Also writes the newer OneLibrary format for CDJ-3000X, OPUS-QUAD, XDJ-AZ and OMNIS-DUO</li>
+        <li data-i18n="spinlist.li.analysis-files-and">Analysis files and artwork</li>
+        <li data-i18n="spinlist.li.writes-only-what">Writes only what changed</li>
+        <li data-i18n="spinlist.li.skips-re-reading">Skips re-reading files it has already checked: re-exporting a 400-song USB reads 0 MB instead of 129 MB</li>
+        <li data-i18n="spinlist.li.use-files-already">Use files already on the USB (no second copy)</li>
+        <li data-i18n="spinlist.li.drag-songs-or">Drag songs or playlists onto the drive to add</li>
+        <li data-i18n="spinlist.li.player-menu-categories">Player menu: categories, order, sort options</li>
+        <li data-i18n="spinlist.li.dj-name-on">DJ name on load</li>
+        <li data-i18n="spinlist.li.warns-before-playlists">Warns before playlists disappear from the USB</li>
+        <li data-i18n="spinlist.li.removes-macos-files">Removes macOS "._" files</li>
+        <li data-i18n="spinlist.li.deep-verify-every">Deep verify: every file read back</li>
+        <li data-i18n="spinlist.li.database-backup-one">Database backup + one-click Undo</li>
+        <li data-i18n="spinlist.li.search-your-usb">Search your USB</li>
+        <li data-i18n="spinlist.li.several-usbs-at-2">Several USBs at once, each verified · new in 1.1</li>
+        <li data-i18n="spinlist.li.max-compatibility-flac">Max Compatibility: FLAC, ALAC and high-resolution songs written as WAV for older CDJs</li>
+        <li data-i18n="spinlist.li.auto-eject-when">Auto Eject when written and verified</li>
+      </ul></div>
+      <div><h3 data-i18n="spinlist.h3.usb-check">USB check</h3><ul class="facts">
+        <li data-i18n="spinlist.li.missing-and-zero">Missing and zero-byte files</li>
+        <li data-i18n="spinlist.li.blocks-apfs-ntfs">Blocks APFS, NTFS, read-only drives</li>
+        <li data-i18n="spinlist.li.warns-when-drive">Warns when a drive is exFAT, which CDJ-2000NXS2 and older players don't read</li>
+        <li data-i18n="spinlist.li.warns-when-fat32">Warns when a FAT32 drive was formatted with a GUID partition map: some older players only see drives with a Master Boot Record map</li>
+        <li data-i18n="spinlist.li.free-space-path">Free space, path length, illegal characters</li>
+        <li data-i18n="spinlist.li.unanalyzed-tracks-duplicates">Unanalyzed tracks, duplicates</li>
+      </ul></div>
+      <div><h3 data-i18n="spinlist.h3.pull-back-from">Pull back from the USB</h3><ul class="facts">
+        <li data-i18n="spinlist.li.hot-cues-memory">Hot cues, memory cues, loops set on the player</li>
+        <li data-i18n="spinlist.li.before-after-per">Before / after per track; you choose</li>
+        <li data-i18n="spinlist.li.play-counts-and">Play counts and ratings</li>
+      </ul></div>
+      <div><h3 data-i18n="spinlist.h3.app">App</h3><ul class="facts">
+        <li data-i18n="spinlist.li.player-dock-waveform">Player dock: waveform, hot cues, Space to preview</li>
+        <li data-i18n="spinlist.li.compact-player">Compact player (M)</li>
+        <li data-i18n="spinlist.li.everything-stays-on">Everything stays on your Mac; nothing uploaded</li>
+        <li data-i18n="spinlist.li.daily-update-check">Daily update check (can be switched off)</li>
+        <li data-i18n="spinlist.li.old-versions-moved">Old versions moved to Trash on update</li>
+        <li data-i18n="spinlist.li.compatibility-report-and">Compatibility report and diagnostics</li>
+        <li data-i18n="spinlist.li.undo-redo-for">Undo / redo for library edits</li>
+        <li data-i18n="spinlist.li.complete-backup-and">Complete backup and restore: library, analysis, artwork, settings</li>
+        <li data-i18n="spinlist.li.macos-12-apple-2">macOS 12+ · Apple silicon and Intel · <span data-winbeta-off>Coming for Windows</span><span data-winbeta>Windows 10 and 11 beta</span></li>
+      </ul></div>
+    </div>
+  </div></section>
+
+  <section class="band" id="measured"><div class="wrap">
+    <h2 data-i18n="spinlist.h2.measured" class="sec-title">Measured</h2>
+    <div class="cmps">
+      <div class="cmp">
+        <h3 data-i18n="spinlist.h3.key-detection-exact">Key detection · exact key</h3>
+        <p data-i18n="spinlist.p.giantsteps-key-604" class="sub">GiantSteps Key · 604 human-labeled dance-music clips</p>
+        <ul class="bars">
+          <li class="us"><span class="who"><b data-i18n="spinlist.b.spinlist">SpinList</b></span><span class="track"><span class="fill" style="--v:67.4%"></span></span><span data-i18n="spinlist.span.67" class="val">67.4%</span></li>
+          <li><span data-i18n="spinlist.span.rekordbox" class="who">rekordbox</span><span class="track"><span class="fill" style="--v:58.8%"></span></span><span data-i18n="spinlist.span.58" class="val">58.8%</span></li>
+          <li><span data-i18n="spinlist.span.spinlist" class="who">SpinList 1.0.4</span><span class="track"><span class="fill" style="--v:52.2%"></span></span><span data-i18n="spinlist.span.52" class="val">52.2%</span></li>
+          <li><span data-i18n="spinlist.span.beatport-tags" class="who">Beatport tags</span><span class="track"><span class="fill" style="--v:25.7%"></span></span><span data-i18n="spinlist.span.25" class="val">25.7%</span></li>
+        </ul>
+        <p data-i18n="spinlist.p.same-minute-clips" class="method">Same 2-minute clips for both apps, default analysis. Test clips not used in training. Model variants tested: 65.7–67.4%. Measured October 9, 2026; detector unchanged since 1.0.5.</p>
+      </div>
+      <div class="cmp">
+        <h3 data-i18n="spinlist.h3.key-detection-safe">Key detection · safe to mix</h3>
+        <p data-i18n="spinlist.p.exact-one-camelot" class="sub">Exact, one Camelot step or relative key · same 604 clips</p>
+        <ul class="bars">
+          <li class="us"><span class="who"><b data-i18n="spinlist.b.spinlist-2">SpinList</b></span><span class="track"><span class="fill" style="--v:81.3%"></span></span><span data-i18n="spinlist.span.81" class="val">81.3%</span></li>
+          <li><span data-i18n="spinlist.span.rekordbox-2" class="who">rekordbox</span><span class="track"><span class="fill" style="--v:73.3%"></span></span><span data-i18n="spinlist.span.73" class="val">73.3%</span></li>
+          <li><span data-i18n="spinlist.span.spinlist-2" class="who">SpinList 1.0.4</span><span class="track"><span class="fill" style="--v:73.3%"></span></span><span data-i18n="spinlist.span.73-2" class="val">73.3%</span></li>
+        </ul>
+        <p data-i18n="spinlist.p.beyond-dance-music" class="method">Beyond dance music: 67.5% exact on GTZAN (837 clips, 9 genres), up from 52.3% with the 1.0.4 method.</p>
+      </div>
+      <div class="cmp">
+        <h3 data-i18n="spinlist.h3.beat-grids-matches">Beat grids · matches or beats rekordbox</h3>
+        <p data-i18n="spinlist.p.spinlist-vs-rekordbox" class="sub">SpinList 1.1.0 vs rekordbox · 602 held-out club tracks</p>
+        <table><colgroup><col style="width:50%"><col style="width:25%"><col style="width:25%"></colgroup>
+          <thead><tr><th></th><th data-i18n="spinlist.th.spinlist">SpinList 1.1.0</th><th data-i18n="spinlist.th.rekordbox">rekordbox</th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="spinlist.td.kick-bars-steady">Kick bars steady within 10 ms</td><td data-i18n="spinlist.td.76" class="us">76.5%</td><td data-i18n="spinlist.td.76-2">76.0%</td></tr>
+            <tr><td data-i18n="spinlist.td.tracks-on-the">Tracks on the beat (90% of bars or more)</td><td data-i18n="spinlist.td.67">67.3%</td><td data-i18n="spinlist.td.67-2" class="us">67.6%</td></tr>
+            <tr><td data-i18n="spinlist.td.tracks-steady-90">Tracks steady (90% of bars or more)</td><td data-i18n="spinlist.td.44" class="us">44.4%</td><td data-i18n="spinlist.td.43">43.5%</td></tr>
+          </tbody>
+        </table>
+        <p data-i18n="spinlist.p.beat-lines-judged" class="method">Beat lines judged against the kick drum in the audio; neither app is the answer key. Measured October 19, 2026.</p>
+      </div>
+    </div>
+    <p data-i18n="spinlist.p.rekordbox-cdj-xdj" class="tmnote">rekordbox, CDJ, XDJ, OPUS-QUAD and OMNIS-DUO are trademarks of AlphaTheta Corporation. Beatport is a trademark of Beatport LLC. Camelot is a trademark of Mixed In Key LLC. ClubPlugins is not affiliated with, sponsored or endorsed by any of them.</p>
+  </div></section>
+
+  <section class="band" id="vs-rbxport"><div class="wrap">
+    <h2 data-i18n="spinlist.h2.spinlist-vs-rbxport" class="sec-title">SpinList vs. rbxport</h2>
+    <table class="vs">
+      <thead><tr><th scope="col"></th><th data-i18n="spinlist.th.spinlist-2" scope="col">SpinList 1.1.0</th><th data-i18n="spinlist.th.rbxport" scope="col">rbxport 1.9.0</th></tr></thead>
+      <tbody>
+        <tr class="grp"><th data-i18n="spinlist.th.where-spinlist-differs" colspan="3" scope="colgroup">Where SpinList differs</th></tr>
+        <tr><th data-i18n="spinlist.th.auto-cues-on" scope="row">Auto cues on phrases</th><td data-i18n="spinlist.td.hot-cues-ah" class="y">Hot cues A–H on 8-bar phrases, memory cue at each section</td><td data-i18n="spinlist.td.no-phrase-detection">No phrase detection; optional memory cue on the first beat</td></tr>
+        <tr><th data-i18n="spinlist.th.energy-and-set" scope="row">Energy and set order</th><td data-i18n="spinlist.td.energy-110-per" class="y">Energy 1–10 per track; orders a playlist by energy</td><td data-i18n="spinlist.td.no-energy-rating">No energy rating or set ordering</td></tr>
+        <tr><th data-i18n="spinlist.th.how-key-accuracy" scope="row">How key accuracy is measured</th><td data-i18n="spinlist.td.against-human-labeled" class="y">Against human-labeled keys: 67.4% exact on 604 GiantSteps clips (rekordbox 58.8%)</td><td data-i18n="spinlist.td.against-rekordbox-keys">Against rekordbox's keys: 141 of 155 match on its reference playlist</td></tr>
+        <tr><th data-i18n="spinlist.th.your-rekordbox-library" scope="row">Your rekordbox library</th><td data-i18n="spinlist.td.imported-spinlist-keeps" class="y">Imported; SpinList keeps its own library and never writes to rekordbox's</td><td data-i18n="spinlist.td.edited-directly-once">Edited directly once editing is unlocked; a backup is recommended first</td></tr>
+        <tr class="grp"><th data-i18n="spinlist.th.where-rbxport-differs" colspan="3" scope="colgroup">Where rbxport differs</th></tr>
+        <tr><th data-i18n="spinlist.th.platforms" scope="row">Platforms</th><td data-i18n="spinlist.td.mac-coming-for">Mac · <span data-winbeta-off>coming for Windows</span><span data-winbeta>Windows (beta)</span></td><td data-i18n="spinlist.td.mac-windows-linux" class="y">Mac, Windows, Linux</td></tr>
+        <tr><th data-i18n="spinlist.th.player-link" scope="row">Player link</th><td data-i18n="spinlist.td.usb-only">USB only</td><td data-i18n="spinlist.td.link-export-over" class="y">LINK EXPORT over Ethernet</td></tr>
+        <tr class="grp"><th data-i18n="spinlist.th.both" colspan="3" scope="colgroup">Both</th></tr>
+        <tr><th data-i18n="spinlist.th.price-analysis" scope="row">Price · analysis</th><td data-i18n="spinlist.td.free-each-app" colspan="2">Free · each app runs its own BPM, grid and key analysis, no rekordbox needed</td></tr>
+        <tr><th data-i18n="spinlist.th.export" scope="row">Export</th><td data-i18n="spinlist.td.several-usbs-at" colspan="2">Several USBs at once · FLAC and M4A written as WAV for older players · auto eject</td></tr>
+        <tr><th data-i18n="spinlist.th.tempo-changes" scope="row">Tempo changes</th><td data-i18n="spinlist.td.grid-follows-tempo" colspan="2">Grid follows tempo changes inside a track</td></tr>
+      </tbody>
+    </table>
+    <p data-i18n="spinlist.p.checked-october-18" class="tmnote">Checked October 18, 2026: SpinList 1.1.0 against rbxport 1.9.0. Sources: rbxport.com and rbxport.com/analysis, the rbxport source code on GitHub (October 16, 2026), and a hands-on test of rbxport 1.9.0 on October 18, 2026. rbxport updates often; corrections: <a href="mailto:support@clubplugins.com">support@clubplugins.com</a>. rbxport is made by TRIODE. ClubPlugins is not affiliated with TRIODE.</p>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <h2 data-i18n="spinlist.h2.what-it-leaves" class="sec-title">What it leaves out</h2>
+    <ul class="out">
+      <li data-i18n="spinlist.li.need-rekordbox-new">Need rekordbox<small>New tracks are added and analyzed in SpinList. Importing a rekordbox library is optional.</small></li>
+      <li data-i18n="spinlist.li.change-your-rekordbox">Change your rekordbox library<small>It reads rekordbox's library and never writes to it.</small></li>
+      <li data-i18n="spinlist.li.change-your-audio">Change your audio files<small>Tags and analysis live in SpinList's library and on the USB.</small></li>
+      <li data-i18n="spinlist.li.upload-anything-everything">Upload anything<small>Everything stays on your Mac.</small></li>
+      <li data-i18n="spinlist.li.play-out-yet">Play out, yet<small>DJ players: paid upgrade, coming soon.</small></li>
+    </ul>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <h2 data-i18n="spinlist.h2.questions" class="sec-title">Questions</h2>
+    <div class="faq">
+      <details><summary data-i18n="spinlist.summary.is-spinlist-free">Is SpinList free?</summary><p data-i18n="spinlist.p.yes-every-feature">Yes, every feature. DJ players will be a paid upgrade, coming soon.</p></details>
+      <details><summary data-i18n="spinlist.summary.do-need-rekordbox">Do I need rekordbox?</summary><p data-i18n="spinlist.p.no-spinlist-keeps">No. SpinList keeps its own library, analyzes new tracks itself and writes the USB itself. Importing an existing rekordbox library is optional, and rekordbox is never modified.</p></details>
+      <details><summary data-i18n="spinlist.summary.which-players-read">Which players read the USB?</summary><p data-i18n="spinlist.p.export-pdb-all">export.pdb: all CDJs. OneLibrary: CDJ-3000X, OPUS-QUAD, XDJ-AZ, OMNIS-DUO. SpinList flags formats only newer players read.</p></details>
+      <details><summary data-i18n="spinlist.summary.does-it-change">Does it change my rekordbox library?</summary><p data-i18n="spinlist.p.no-it-imports">No. It imports tracks, cues, playlists and waveforms, and rekordbox itself is never modified.</p></details>
+      <details><summary data-i18n="spinlist.summary.which-drive-formats">Which drive formats work?</summary><p data-i18n="spinlist.p.fat32-and-exfat">FAT32 and exFAT. APFS, NTFS and read-only drives are blocked. You get a warning when a drive is exFAT (CDJ-2000NXS2 and older players don't read it) or when a FAT32 drive was formatted with a GUID partition map (some older players only see drives with a Master Boot Record map).</p></details>
+      <details><summary data-i18n="spinlist.summary.can-undo-an">Can I undo an export?</summary><p data-i18n="spinlist.p.yes-spinlist-backs">Yes. SpinList backs up the USB's database before writing; one click restores it.</p></details>
+      <details><summary data-i18n="spinlist.summary.which-macs">Which Macs?</summary><p data-i18n="spinlist.p.macos-12-or">macOS 12 or later, Apple silicon or Intel (separate downloads).</p></details>
+      <details><summary data-i18n="spinlist.summary.windows">Windows?</summary><p data-i18n="spinlist.p.mac-now-coming"><span data-winbeta-off>Mac now; coming for Windows.</span><span data-winbeta>Yes, in beta: Windows 10 and 11, 64-bit (x64). The installer isn't code-signed yet, so Windows may warn before it opens (<a href="#windows">what to click</a>).</span></p></details>
+    </div>
+  </div></section>
+
+  <section class="band" id="download"><div class="wrap get">
+    <div>
+      <h2 data-i18n="spinlist.h2.download" class="sec-title">Download</h2>
+      <p data-i18n="spinlist.p.spinlist-for-mac" class="lead-line">SpinList 1.1.1 for Mac · free, every feature</p>
+      <div class="row"><a data-i18n="spinlist.a.download-spinlist-free-2" class="btn" data-download="spinlist" href="/download/spinlist">Download SpinList · free</a><a data-i18n="spinlist.a.windows-beta" data-winbeta class="btn alt" href="/download/spinlist-windows">Windows (beta) · free</a></div>
+      <p data-i18n="spinlist.p.windows-beta-note" data-winbeta class="fine" id="windows">Windows (beta): SpinList 1.3.0 for Windows 10 and 11, 64-bit (x64). The installer isn't code-signed yet, so Windows may show "Windows protected your PC" or "Unknown publisher": click More info, then Run anyway. Only install it from clubplugins.com or GitHub (clubplugins/downloads), and check the file first: in PowerShell, <code>Get-FileHash .\SpinList-1.3.0-beta-Windows-x64-Setup.exe</code> should show <code>WINBETA_SHA256</code>. Same free USB export as the Mac. Beat grids use SpinList's previous grid engine on Windows; the newest one is Mac-only for now. It's a beta: tell us what breaks at <a href="mailto:support@clubplugins.com">support@clubplugins.com</a>.</p>
+    </div>
+    <dl class="spec">
+      <dt data-i18n="spinlist.dt.macos">macOS</dt><dd data-i18n="spinlist.dd.12-or-later">12 or later</dd>
+      <dt data-i18n="spinlist.dt.mac">Mac</dt><dd data-i18n="spinlist.dd.apple-silicon-or">Apple silicon or Intel (separate downloads)</dd>
+      <dt data-i18n="spinlist.dt.windows">Windows</dt><dd data-i18n="spinlist.dd.coming-for-windows"><span data-winbeta-off>Coming for Windows</span><span data-winbeta>10 and 11, 64-bit (x64) · beta · not code-signed yet · <a href="/download/spinlist-windows">Download</a></span></dd>
+      <dt data-i18n="spinlist.dt.players">Players</dt><dd data-i18n="spinlist.dd.cdj-and-xdj">CDJ and XDJ style players</dd>
+      <dt data-i18n="spinlist.dt.price">Price</dt><dd data-i18n="spinlist.dd.free-every-feature">Free · every feature</dd>
+      <dt data-i18n="spinlist.dt.dj-players">DJ players</dt><dd data-i18n="spinlist.dd.paid-upgrade-coming">Paid upgrade, coming soon</dd>
+      <dt data-i18n="spinlist.dt.help">Help</dt><dd><a data-i18n="spinlist.a.support-clubplugins-com" href="mailto:support@clubplugins.com">support@clubplugins.com</a></dd>
+    </dl>
+  </div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <span data-i18n="spinlist.span.2026-clubplugins-llc">© 2026 ClubPlugins LLC</span>
+  <a data-i18n="spinlist.a.support-2" href="/support/">Support</a><a data-i18n="spinlist.a.github-2" href="https://github.com/tsmartin29" rel="me noopener">GitHub</a><a data-i18n="spinlist.a.terms" href="/terms.html">Terms</a><a data-i18n="spinlist.a.spinlist-license" href="/eula-spinlist/">SpinList license</a><a data-i18n="spinlist.a.all-sales-are" href="/refunds.html">All sales are final</a><a data-i18n="spinlist.a.privacy" href="/privacy.html">Privacy</a><a data-i18n="spinlist.a.support-clubplugins-com-2" href="mailto:support@clubplugins.com">support@clubplugins.com</a><a href="/es/spinlist/" hreflang="es" lang="es">Español</a><a href="/nl/spinlist/" hreflang="nl" lang="nl">Nederlands</a><a href="/it/spinlist/" hreflang="it" lang="it">Italiano</a><a href="/pt/spinlist/" hreflang="pt" lang="pt">Português</a>
+  <span data-i18n="spinlist.span.rekordbox-cdj-and" class="tm">rekordbox, CDJ and XDJ are trademarks of AlphaTheta Corporation; SpinList isn't affiliated with or endorsed by AlphaTheta. Camelot is a trademark of Mixed In Key LLC.</span>
+</div></footer>
+<script src="/assets/site.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

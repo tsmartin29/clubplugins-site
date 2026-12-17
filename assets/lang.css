@@ -1,0 +1,22 @@
+/* Language switcher (EN | ES) and the Spanish-page notices (19 Oct 2026). Loaded by every page, both languages. */
+.top .lang { display: flex; align-items: center; gap: 5px; margin-left: auto; flex: none; font-size: 13px; color: var(--fg3, #5f636a); }
+.top .lang + nav { margin-left: 8px; }
+.top .lang a { text-decoration: none; color: var(--fg2, #4c4f55); padding: 6px 3px; border-radius: 6px; font-weight: 500; }
+.top .lang a:hover { color: var(--fg, #111214); }
+.top .lang a[aria-current] { color: var(--fg, #111214); font-weight: 700; }
+.top .lang a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+@media (max-width: 719px) {
+  .top .lang { min-height: 40px; }
+  .top .lang + nav { margin: 0 -16px; }
+  html[lang="es"] .top nav a { padding: 8px 3px; font-size: 12.5px; }   /* Spanish labels are longer */
+}
+footer.foot .wrap a[hreflang] { white-space: nowrap; }
+/* legal pages (light theme, no header) */
+.langline { font-size: 14px; margin: 14px 0 0; color: #5f636a; }
+.langline a[aria-current] { color: #111214; font-weight: 700; text-decoration: none; }
+.trans { font-size: 14px; margin: 14px 0 0; padding: 10px 12px; border: 1px solid rgba(0,0,0,.14); border-radius: 8px; background: rgba(0,0,0,.035); }
+/* "¿Ver en español?" prompt: shown once to browsers set to Spanish, never redirects */
+.langhint { position: relative; display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center; align-items: center; padding: 9px 44px 9px 16px; background: #2b2b29; color: #f4f3f0; font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+.langhint a { color: #fff; font-weight: 700; }
+.langhint button { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); background: none; border: 0; color: #f4f3f0; font-size: 22px; line-height: 1; padding: 6px 10px; cursor: pointer; }
+@media print { .langhint, .langline { display: none !important; } }

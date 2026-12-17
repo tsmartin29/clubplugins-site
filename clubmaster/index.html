@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i18n="clubmaster.title">ClubMaster: quick club masters of your own tracks | ClubPlugins</title>
+<meta data-i18n="clubmaster.meta.description" name="description" content="ClubMaster makes a quick, loud club master of your own unreleased track to test on a club system, send to DJs or play out before it is professionally mixed and mastered. It does not replace an engineer. Early access, out now: $30, 7-day trial.">
+<meta data-i18n="clubmaster.meta.og-title" property="og:title" content="ClubMaster: mixing and mastering toward your reference tracks">
+<meta data-i18n="clubmaster.meta.og-description" property="og:description" content="Quick club masters of your own unreleased tracks, for testing and playing out before a professional mix and master. Early access, out now: $30, 7-day trial.">
+<meta property="og:image" content="https://clubplugins.com/assets/new/clubmaster-compare.jpg">
+<meta property="og:url" content="https://clubplugins.com/clubmaster/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#191918">
+<link rel="icon" href="/assets/new/clubmaster-mark.png">
+<link rel="apple-touch-icon" href="/assets/icon-512.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.wm { height: clamp(28px, 4vw, 38px); width: auto; margin: 0 0 28px; }
+.steps { counter-reset: s; }
+.steps h3 span { color: var(--fg3); font-variant-numeric: tabular-nums; margin-right: 10px; }
+</style>
+<link rel="alternate" hreflang="en" href="https://clubplugins.com/clubmaster/">
+<link rel="alternate" hreflang="es" href="https://clubplugins.com/es/clubmaster/">
+<link rel="alternate" hreflang="nl" href="https://clubplugins.com/nl/clubmaster/">
+<link rel="alternate" hreflang="it" href="https://clubplugins.com/it/clubmaster/">
+<link rel="alternate" hreflang="pt" href="https://clubplugins.com/pt/clubmaster/">
+<link rel="alternate" hreflang="x-default" href="https://clubplugins.com/clubmaster/">
+<link rel="stylesheet" href="/assets/lang.css">
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a data-i18n="clubmaster.a.clubplugins" class="brand" href="/"><img src="/assets/mark-clean.png" alt="" width="22" height="22">ClubPlugins</a>
+  <div class="lang" role="group" aria-label="Language"><a href="/clubmaster/" hreflang="en" lang="en" aria-current="true">EN</a><span aria-hidden="true">|</span><a href="/es/clubmaster/" hreflang="es" lang="es">ES</a><span aria-hidden="true">|</span><a href="/nl/clubmaster/" hreflang="nl" lang="nl">NL</a><span aria-hidden="true">|</span><a href="/it/clubmaster/" hreflang="it" lang="it">IT</a><span aria-hidden="true">|</span><a href="/pt/clubmaster/" hreflang="pt" lang="pt">PT</a></div>
+  <nav data-i18n="clubmaster.nav.aria-label.products" aria-label="Products"><a data-i18n="clubmaster.a.spinlist" href="/spinlist/">SpinList</a><a data-i18n="clubmaster.a.instruments" href="/instruments/">Instruments</a><a data-i18n="clubmaster.a.clubmaster" href="/clubmaster/" aria-current="page">ClubMaster</a><a data-i18n="clubmaster.a.tools" href="/tools/">Tools</a><a href="/cover4/">Partner Companies</a><a data-i18n="clubmaster.a.support" href="/support/">Support</a><a data-i18n="clubmaster.a.github" href="https://github.com/tsmartin29" rel="me noopener">GitHub</a></nav>
+</div></header>
+
+<main>
+  <section class="band hero"><div class="wrap">
+    <img data-i18n="clubmaster.img.alt.clubmaster" class="wm" src="/assets/new/clubmaster-wordmark.png" width="1140" height="170" alt="ClubMaster">
+    <span data-i18n="clubmaster.span.early-access-october" class="label">Early access · $30 · out now</span>
+    <h1 data-i18n="clubmaster.h1.mixing-and-mastering">Quick club masters of your own tracks.<span>For testing on a club system, sending to DJs and playing out, before a professional mixes and masters them.</span></h1>
+    <ul class="lines">
+      <li data-i18n="clubmaster.li.references-released-records">References: released records you love, your own tracks, or the built-in club / house target</li>
+      <li data-i18n="clubmaster.li.mixing-and-mastering">A loud, club-ready reference master in one plug-in: MIX &amp; MASTER, Fix the mix and four guided steps</li>
+      <li data-i18n="clubmaster.li.pro-more-valuable">A professional mixing and mastering engineer is worth far more than this tool, and ClubMaster does not replace one. When the track is ready for release, take it to a pro.</li>
+      <li data-i18n="clubmaster.li.compared-at-matched">Compared at matched loudness · AU, VST3 and standalone for Mac · <span data-winbeta-off>Coming for Windows</span><span data-winbeta>Windows beta: VST3</span></li>
+    </ul>
+    <div class="row"><a data-i18n="clubmaster.a.download-trial" class="btn" data-download="cm" href="/download/clubmaster">Download the 7-day trial</a><a data-i18n="clubmaster.a.buy-30" class="btn alt" data-buy="cm" href="/buy/clubmaster">Buy · $30</a><a data-i18n="clubmaster.a.windows-beta" data-winbeta class="btn alt" href="/download/clubmaster-windows">Windows (beta)</a><a data-i18n="clubmaster.a.how-it-works" class="btn alt" href="#reference">How it works</a></div>
+    <p data-i18n="clubmaster.p.windows-beta-note" data-winbeta class="fine" id="windows">Windows (beta): VST3 for 64-bit Windows 10 and 11 (x64). Not code-signed yet, so Windows may warn before it opens; the read-me in the ZIP shows what to click. Same 7-day trial and the same $30 licence. ClubMix (MIX &amp; MASTER, Fix the mix) is Mac-only for now. SHA-256 of the ZIP: <code>WINBETA_SHA256</code></p>
+    <figure class="fig"><div class="media"><img data-i18n="clubmaster.img.alt.clubmaster-compare-page" src="/assets/new/clubmaster-compare.jpg" width="2440" height="1636" alt="ClubMaster Compare page: tonal balance of your mix against the reference tracks, loudness, punch, width and low-end stats, closeness ring and biggest differences" fetchpriority="high"></div></figure>
+  </div></section>
+
+  <section class="band" id="purpose"><div class="wrap">
+    <h2 data-i18n="clubmaster.h2.what-its-for" class="sec-title">What ClubMaster is for</h2>
+    <ul class="facts">
+      <li data-i18n="clubmaster.li.what-it-makes"><b>What it makes:</b> a quick, loud club master of a track you made yourself, built from the reference tracks you pick or the built-in club / house target</li>
+      <li data-i18n="clubmaster.li.what-for"><b>What it's for:</b> hearing the track on a club system, sending it to DJs, or playing it out before it has been professionally mixed and mastered</li>
+      <li data-i18n="clubmaster.li.what-it-isnt"><b>What it isn't:</b> a replacement for a professional mixing and mastering engineer. A good engineer is far more valuable than this tool and hears things it can't</li>
+      <li data-i18n="clubmaster.li.when-ready"><b>When the track is ready for release:</b> take it to a pro, and keep the ClubMaster version for your own demos and test plays</li>
+    </ul>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <h2 data-i18n="clubmaster.h2.how-it-works" class="sec-title">How it works</h2>
+    <ol class="covers">
+      <li><span data-i18n="clubmaster.span.01">01</span><a data-i18n="clubmaster.a.reference-tick-any" href="#reference">Reference: tick any number of tracks<small>Measured into one range of tone, loudness, punch and width</small></a></li>
+      <li><span data-i18n="clubmaster.span.02">02</span><a data-i18n="clubmaster.a.compare-one-closeness" href="#compare">Compare: one closeness score, 0–100<small>Your mix against that range, live, with the biggest differences in plain words</small></a></li>
+      <li><span data-i18n="clubmaster.span.03">03</span><a data-i18n="clubmaster.a.arrangement-the-references" href="#arrangement">Arrangement: the references' layout, bar by bar<small>Build template and arrangement sets for Ableton Live</small></a></li>
+      <li><span data-i18n="clubmaster.span.04">04</span><a data-i18n="clubmaster.a.fix-the-mix" href="#fix">Fix the mix: the biggest gaps first<small>A Fix button for each in Ableton Live</small></a></li>
+      <li><span data-i18n="clubmaster.span.05">05</span><a data-i18n="clubmaster.a.master-one-chain" href="#master">Master: one chain, one AMOUNT dial<small>Lands on Streaming, Loud or Club loudness under a −1.0 dBTP ceiling</small></a></li>
+    </ol>
+  </div></section>
+
+  <section class="band ch" id="reference"><div class="wrap">
+    <span data-i18n="clubmaster.span.01-reference" class="label">01 · Reference</span>
+    <h2 data-i18n="clubmaster.h2.any-number-of">Any number of reference tracks.<span>No limit on how many you tick.</span></h2>
+    <div class="split">
+      <div class="how">
+        <h3 data-i18n="clubmaster.h3.how-it-works">How it works</h3>
+        <ul class="facts">
+          <li data-i18n="clubmaster.li.add-songs-wav"><b>Add songs:</b> WAV, AIFF, MP3, FLAC or M4A, 30 seconds to 20 minutes each; tick as many as you want</li>
+          <li data-i18n="clubmaster.li.measured-per-song"><b>Measured per song:</b> 30 tonal bands from 30 Hz to 18 kHz; short-term (3 s), loudest-moment and integrated loudness; punch (peak to loudness); stereo width in 4 bands plus left/right correlation; where each section falls, bar by bar</li>
+          <li data-i18n="clubmaster.li.range-not-one"><b>A range, not one target:</b> your ticked tracks become the median and the 10–90% spread of every measurement, so one odd record can't pull the target</li>
+          <li data-i18n="clubmaster.li.same-part-of"><b>Same part of the song:</b> compare drops with drops, breakdowns with breakdowns, or the whole track</li>
+          <li data-i18n="clubmaster.li.nothing-ticked-the"><b>Nothing ticked:</b> the built-in club / house target</li>
+        </ul>
+      </div>
+      <figure class="media"><img data-i18n="clubmaster.img.alt.clubmaster-frequency-view" src="/assets/new/clubmaster-compare-frequency.jpg" width="2440" height="1636" loading="lazy" alt="ClubMaster Frequency view: your mix's tonal curve against the references' median and 10 to 90 percent range"></figure>
+    </div>
+  </div></section>
+
+  <section class="band ch" id="compare"><div class="wrap">
+    <span data-i18n="clubmaster.span.02-compare" class="label">02 · Compare</span>
+    <h2 data-i18n="clubmaster.h2.one-closeness-score">One closeness score, 0–100.<span>Tone 50%, loudness and punch 25%, width 25%.</span></h2>
+    <div class="split">
+      <div class="how">
+        <h3 data-i18n="clubmaster.h3.how-it-works-2">How it works</h3>
+        <ul class="facts">
+          <li data-i18n="clubmaster.li.live-your-mix"><b>Live:</b> your mix is measured over the last 10 seconds as it plays and drawn against the references' range</li>
+          <li data-i18n="clubmaster.li.matched-loudness-tonal"><b>Matched loudness:</b> tonal curves are measured relative to each song's loudness, so a louder track doesn't look brighter</li>
+          <li data-i18n="clubmaster.li.the-score-each"><b>The score:</b> each measurement scores full marks at the references' median, a little less at the edge of their range, and drops off beyond it</li>
+          <li data-i18n="clubmaster.li.biggest-differences-written"><b>Biggest differences:</b> written as plain sentences, largest first, each with what to change</li>
+          <li data-i18n="clubmaster.li.listen-switch-between"><b>Listen:</b> switch between your mix and a reference, played at the loudness you're hearing from your master</li>
+          <li data-i18n="clubmaster.li.snapshots-save-moment"><b>Snapshots:</b> save a moment, make one change, and see whether the score went up</li>
+        </ul>
+      </div>
+      <figure class="media"><img data-i18n="clubmaster.img.alt.clubmaster-sections-view" src="/assets/new/clubmaster-compare-sections.jpg" width="2440" height="1636" loading="lazy" alt="ClubMaster Sections view: where the references' intros, drops and breakdowns fall, bar by bar"></figure>
+    </div>
+    <div class="errshots" style="margin-top:40px">
+      <figure><img data-i18n="clubmaster.img.alt.overview-tonal-balance" src="/assets/new/clubmaster-compare-overview.jpg" width="2440" height="1636" loading="lazy" alt="Overview: tonal balance, key stats and biggest differences"><figcaption data-i18n="clubmaster.figcaption.overview-tonal-balance">Overview: tonal balance, key stats, biggest differences</figcaption></figure>
+      <figure><img data-i18n="clubmaster.img.alt.snapshots-now-against" src="/assets/new/clubmaster-compare-snapshots.jpg" width="2440" height="1636" loading="lazy" alt="Snapshots: now against an earlier snapshot"><figcaption data-i18n="clubmaster.figcaption.snapshots-now-against">Snapshots: now against an earlier moment</figcaption></figure>
+    </div>
+  </div></section>
+
+  <section class="band ch" id="arrangement"><div class="wrap">
+    <span data-i18n="clubmaster.span.03-arrangement" class="label">03 · Arrangement</span>
+    <h2 data-i18n="clubmaster.h2.arrangement-the-references">Arrangement.<span>The references' layout, bar by bar, and Live sets built from it.</span></h2>
+    <div class="split">
+      <div class="how">
+        <h3 data-i18n="clubmaster.h3.how-it-works-3">How it works</h3>
+        <ul class="facts">
+          <li data-i18n="clubmaster.li.the-strip-what"><b>The strip:</b> what share of your references is in the intro, groove, breakdown, build, drop or outro at each bar, drawn against Live's playhead, with the drums, bass, vocals and music of your own track underneath</li>
+          <li data-i18n="clubmaster.li.medians-the-references"><b>Medians:</b> the references' section lengths in bars and loudness per section, under the strip</li>
+          <li data-i18n="clubmaster.li.build-template-writes"><b>Build template:</b> writes a Live template from the ticked songs: median tempo, section markers, track groups, timing and a master chain made from Live's own devices, into User Library › Templates · start with File › New Live Set from Template</li>
+          <li data-i18n="clubmaster.li.arrangement-set-right"><b>Arrangement set:</b> right-click a reference for an Ableton Live set with its audio, tempo, locators at every section and a Structure track, so its layout sits next to yours · one set per song, or all ticked songs at once</li>
+          <li data-i18n="clubmaster.li.summary-sheet-right"><b>Summary sheet:</b> right-click a reference for a one-page sheet with its arrangement timeline, section lengths, loudness and width per band; opens in your browser</li>
+          <li data-i18n="clubmaster.li.ableton-live-only"><b>Ableton Live only:</b> Build template and Arrangement set are greyed out in other DAWs; the strip and the sheet work everywhere</li>
+        </ul>
+      </div>
+      <figure class="media"><img data-i18n="clubmaster.img.alt.clubmaster-arrangement-strip" src="/assets/new/clubmaster-arrangement-strip.jpg" width="1810" height="730" loading="lazy" alt="ClubMaster's arrangement strip: the share of the references in intro, groove, breakdown, build, drop and outro at each bar, with the median section lengths and loudness below"></figure>
+    </div>
+    <p data-i18n="clubmaster.p.ableton-and-ableton" class="tmnote">Ableton and Ableton Live are trademarks of Ableton AG.</p>
+  </div></section>
+
+  <section class="band ch" id="fix"><div class="wrap">
+    <span data-i18n="clubmaster.span.04-fix-the" class="label">04 · Fix the mix</span>
+    <h2 data-i18n="clubmaster.h2.the-biggest-gaps">The biggest gaps first.<span>A Fix button for each in Ableton Live.</span></h2>
+    <div class="split">
+      <div class="how">
+        <h3 data-i18n="clubmaster.h3.how-it-works-4">How it works</h3>
+        <ul class="facts">
+          <li data-i18n="clubmaster.li.problems-are-ranked">Problems are ranked by how much fixing each would raise the closeness score</li>
+          <li data-i18n="clubmaster.li.the-top-three">The top three come first, each in plain words (for example: the bass is 3.1 dB quieter than the references in the drop)</li>
+          <li data-i18n="clubmaster.li.in-ableton-live"><b>In Ableton Live:</b> Fix changes your set directly as one Live undo step; ClubMaster measures the result and takes it back unless the mix got closer</li>
+          <li data-i18n="clubmaster.li.mix-master-one"><b>MIX &amp; MASTER:</b> one button fixes the mix in Live, then masters it</li>
+          <li data-i18n="clubmaster.li.before-after-to">Before / After to hear each fix · in other DAWs the same list tells you what to change by hand</li>
+        </ul>
+      </div>
+      <figure class="media"><img data-i18n="clubmaster.img.alt.clubmaster-fix-the" src="/assets/new/clubmaster-studio-2-fix-the-mix.jpg" width="2440" height="1520" loading="lazy" alt="ClubMaster Fix the mix: three ranked problems, each with Fix and Before / After"></figure>
+    </div>
+  </div></section>
+
+  <section class="band ch" id="master"><div class="wrap">
+    <span data-i18n="clubmaster.span.05-master" class="label">05 · Master</span>
+    <h2 data-i18n="clubmaster.h2.one-chain-one">One chain, one AMOUNT dial.<span>Streaming −14, Loud −9 or Club −7 LUFS, under −1.0 dBTP.</span></h2>
+    <div class="split">
+      <div class="how">
+        <h3 data-i18n="clubmaster.h3.how-it-works-5">How it works</h3>
+        <ul class="facts">
+          <li data-i18n="clubmaster.li.listen-clubmaster-learns"><b>Listen:</b> ClubMaster learns the loudest part of your mix; the audio it learns from is never saved</li>
+          <li data-i18n="clubmaster.li.the-chain-tone"><b>The chain:</b> tone, resonance taming, saturation, width (low end kept mono), gain, clipper, limiter, set together toward your references</li>
+          <li data-i18n="clubmaster.li.loudness-the-gain"><b>Loudness:</b> the gain for each target is found by running the real chain in the background, so the master lands on the target you pick</li>
+          <li data-i18n="clubmaster.li.amount-0100-scales"><b>AMOUNT:</b> 0–100% scales every stage at once, loudness included; 0% leaves the mix untouched</li>
+          <li data-i18n="clubmaster.li.true-peak-the"><b>True peak:</b> the limiter checks the peaks between samples with 8× oversampling</li>
+          <li data-i18n="clubmaster.li.before-after-matched"><b>Before / After:</b> matched in loudness, so you hear the change rather than the volume</li>
+        </ul>
+      </div>
+      <figure class="media"><img data-i18n="clubmaster.img.alt.clubmaster-master-step" src="/assets/new/clubmaster-studio-3-master.jpg" width="2440" height="1520" loading="lazy" alt="ClubMaster Master step: AMOUNT dial, Streaming / Loud / Club targets, loudness and true-peak readouts"></figure>
+    </div>
+    <p data-i18n="clubmaster.p.screens-are-early" class="tmnote">Release check (streaming loudness preview, true peak after AAC encoding, mono and phase) is in design. Ableton and Ableton Live are trademarks of Ableton AG.</p>
+  </div></section>
+
+  <section class="band" id="chain"><div class="wrap">
+    <h2 data-i18n="clubmaster.h2.the-chain-stage" class="sec-title">The chain, stage by stage</h2>
+    <p data-i18n="clubmaster.p.seven-stages-in" class="lead-line">Seven stages in this order. LISTEN sets each one from your mix and the references; you tune with AMOUNT, the trims and the limiter style. The same code runs live and in the background simulation that finds the loudness.</p>
+    <div class="cmps">
+      <div class="cmp">
+        <h3 data-i18n="clubmaster.h3.tone">1 · TONE</h3>
+        <p data-i18n="clubmaster.p.eq-toward-the" class="sub">EQ toward the references' balance</p>
+        <dl class="spec">
+          <dt data-i18n="clubmaster.dt.bands">Bands</dt><dd data-i18n="clubmaster.dd.low-shelf-90">Low shelf 90 Hz · bells 220, 550, 1,400 and 3,500 Hz · high shelf 9 kHz</dd>
+          <dt data-i18n="clubmaster.dt.set-by-listen">Set by LISTEN</dt><dd data-i18n="clubmaster.dd.six-gains-fitted">Six gains, fitted to the difference between your mix and the references, then corrected once at the simulated output</dd>
+          <dt data-i18n="clubmaster.dt.range">Range</dt><dd data-i18n="clubmaster.dd.up-to-db">Up to ±4 dB per band at AMOUNT 100% · in MIX &amp; MASTER only what sits outside the references' 10–90% range is corrected, up to ±6 dB, with no narrow bells</dd>
+          <dt data-i18n="clubmaster.dt.your-control">Your control</dt><dd data-i18n="clubmaster.dd.tone-strength-0200">TONE STRENGTH 0–200% · on / off</dd>
+        </dl>
+      </div>
+      <div class="cmp">
+        <h3 data-i18n="clubmaster.h3.tame">2 · TAME</h3>
+        <p data-i18n="clubmaster.p.resonance-taming-clubtame" class="sub">Resonance taming, ClubTame's SURGICAL engine</p>
+        <dl class="spec">
+          <dt data-i18n="clubmaster.dt.band">Band</dt><dd data-i18n="clubmaster.dd.200-hz12-khz">200 Hz–12 kHz · attack 5 ms · release 80 ms · stereo linked</dd>
+          <dt data-i18n="clubmaster.dt.set-by-listen-2">Set by LISTEN</dt><dd data-i18n="clubmaster.dd.depth-your-mix">Depth = 0.7 × (your mix's resonance minus the references'), nothing under 0.75 dB, capped at 6 dB</dd>
+          <dt data-i18n="clubmaster.dt.your-control-2">Your control</dt><dd data-i18n="clubmaster.dd.depth-trim-db">DEPTH TRIM ±6 dB · on / off</dd>
+        </dl>
+      </div>
+      <div class="cmp">
+        <h3 data-i18n="clubmaster.h3.heat">3 · HEAT</h3>
+        <p data-i18n="clubmaster.p.saturation-and-glue" class="sub">Saturation and glue, ClubHeat's engine with the low-end mode on</p>
+        <dl class="spec">
+          <dt data-i18n="clubmaster.dt.fixed">Fixed</dt><dd data-i18n="clubmaster.dd.tape-character-rms">TAPE character · RMS detector, attack 30 ms, release 250 ms · side-chain high-passed at 90 Hz · knee 6 dB · 2× oversampling · level-neutral</dd>
+          <dt data-i18n="clubmaster.dt.low-end-mode">Low-end mode</dt><dd data-i18n="clubmaster.dd.tape-drives-the">TAPE drives the lows 6 dB less · the compressor reads the true bass level, so it doesn't ripple</dd>
+          <dt data-i18n="clubmaster.dt.set-by-listen-3">Set by LISTEN</dt><dd data-i18n="clubmaster.dd.strength-from-the">Strength from the gap between your mix's punch and the references', 0–100%; off under 5%</dd>
+          <dt data-i18n="clubmaster.dt.your-control-3">Your control</dt><dd data-i18n="clubmaster.dd.glue-trim-100">GLUE TRIM ±100% · on / off</dd>
+        </dl>
+      </div>
+      <div class="cmp">
+        <h3 data-i18n="clubmaster.h3.width">4 · WIDTH</h3>
+        <p data-i18n="clubmaster.p.mid-side-with" class="sub">Mid / side, with the bass kept mono</p>
+        <dl class="spec">
+          <dt data-i18n="clubmaster.dt.mono-bass">Mono bass</dt><dd data-i18n="clubmaster.dd.below-120-hz">Below 120 Hz the sides are turned down toward mono, with a clean crossover so the width above stays</dd>
+          <dt data-i18n="clubmaster.dt.set-by-listen-4">Set by LISTEN</dt><dd data-i18n="clubmaster.dd.sides-above-120">Sides above 120 Hz nudged −4 to +3 dB toward the references' width, weighted by band</dd>
+          <dt data-i18n="clubmaster.dt.your-control-4">Your control</dt><dd data-i18n="clubmaster.dd.sides-trim-db">SIDES TRIM ±6 dB · on / off</dd>
+        </dl>
+      </div>
+      <div class="cmp">
+        <h3 data-i18n="clubmaster.h3.gain">5 · GAIN</h3>
+        <p data-i18n="clubmaster.p.loudness-to-the" class="sub">Loudness to the target</p>
+        <dl class="spec">
+          <dt data-i18n="clubmaster.dt.how">How</dt><dd data-i18n="clubmaster.dd.the-gain-for">The gain for each target is found by running the real chain over the learned audio in the background, to within 0.03 LU · switching TARGET is instant · changing a trim or switch re-runs it after 0.6 s</dd>
+          <dt data-i18n="clubmaster.dt.range-2">Range</dt><dd data-i18n="clubmaster.dd.24-to-36">−24 to +36 dB · push capped at 14 dB over the plain loudness gain; a very dynamic mix on Club can stop short, and the LOUDNESS card says how loud it got</dd>
+          <dt data-i18n="clubmaster.dt.your-control-5">Your control</dt><dd data-i18n="clubmaster.dd.loudness-trim-db">LOUDNESS TRIM ±3 dB · on / off (off = no push, the ceiling still holds)</dd>
+        </dl>
+      </div>
+      <div class="cmp">
+        <h3 data-i18n="clubmaster.h3.clip">6 · CLIP</h3>
+        <p data-i18n="clubmaster.p.peak-shaver-clubclip" class="sub">Peak shaver, ClubClip's Tight engine</p>
+        <dl class="spec">
+          <dt data-i18n="clubmaster.dt.fixed-2">Fixed</dt><dd data-i18n="clubmaster.dd.oversampling">2× oversampling</dd>
+          <dt data-i18n="clubmaster.dt.set-by-listen-5">Set by LISTEN</dt><dd data-i18n="clubmaster.dd.shaves-about-40">Shaves about 40% of the typical peaks' overshoot, at most 4 dB</dd>
+          <dt data-i18n="clubmaster.dt.your-control-6">Your control</dt><dd data-i18n="clubmaster.dd.shave-trim-db">SHAVE TRIM ±3 dB · on / off</dd>
+        </dl>
+      </div>
+      <div class="cmp">
+        <h3 data-i18n="clubmaster.h3.limit">7 · LIMIT</h3>
+        <p data-i18n="clubmaster.p.true-peak-limiter" class="sub">True-peak limiter</p>
+        <dl class="spec">
+          <dt data-i18n="clubmaster.dt.ceiling">Ceiling</dt><dd data-i18n="clubmaster.dd.dbtp-fixed-ms">−1.0 dBTP, fixed · 1.5 ms look-ahead · 8× inter-sample peak estimate · program-dependent release, 100 ms</dd>
+          <dt data-i18n="clubmaster.dt.styles">Styles</dt><dd data-i18n="clubmaster.dd.clean-modern-default">Clean · Modern (default) · Loud. Modern and Loud hold the gain through each bass cycle and send transients to a 4× clip stage</dd>
+          <dt data-i18n="clubmaster.dt.your-control-7">Your control</dt><dd data-i18n="clubmaster.dd.limiter-style-on">LIMITER STYLE · on / off</dd>
+        </dl>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="band" id="mixmaster"><div class="wrap">
+    <h2 data-i18n="clubmaster.h2.mix-master-step" class="sec-title">MIX &amp; MASTER, step by step</h2>
+    <div class="cols two">
+      <div class="how">
+        <h3 data-i18n="clubmaster.h3.what-the-button">What the button does in Ableton Live</h3>
+        <ul class="facts">
+          <li data-i18n="clubmaster.li.clears-what-an"><b>1 · Clears</b> what an earlier MIX added, so it solves from your own mix</li>
+          <li data-i18n="clubmaster.li.finds-every-element"><b>2 · Finds every element</b> (kick, bass, drums, vocals, music, FX) from track names, clips, samples, instruments and MIDI · MIDI tracks with no instrument are never measured or moved</li>
+          <li data-i18n="clubmaster.li.measures-one-bar"><b>3 · Measures</b> one 4-bar loop of the drop: the whole mix, then each element soloed for a few seconds, twice first to learn the noise</li>
+          <li data-i18n="clubmaster.li.solves-element-levels"><b>4 · Solves</b> element levels, channel EQ and the broad master tone in one go, each fault fixed where it comes from · levels up to 5 dB per element · channel EQ up to 6 dB · master tone up to 6 dB</li>
+          <li data-i18n="clubmaster.li.applies-the-moves"><b>5 · Applies</b> the moves as one Live undo step: on the channel fader only when it has no volume automation, otherwise on a CR Level Utility at the end of the track · faders with automation are never written</li>
+          <li data-i18n="clubmaster.li.checks-measures-again"><b>6 · Checks:</b> measures again and keeps a change only if it improves on before by at least 0.3 dB (or twice the noise); otherwise it's undone</li>
+          <li data-i18n="clubmaster.li.reports-the-score"><b>7 · Reports</b> the score before → after, what moved, and what MASTER will take on the master</li>
+          <li data-i18n="clubmaster.li.masters-picks-the"><b>8 · Masters:</b> picks the target nearest the ticked tracks' loudness, sets AMOUNT to 100%, Modern limiter, and listens again on the improved mix</li>
+          <li data-i18n="clubmaster.li.time-about-23"><b>Time:</b> about 2–3 minutes, hands off Live</li>
+        </ul>
+      </div>
+      <div class="how">
+        <h3 data-i18n="clubmaster.h3.fix-the-mix">Fix the mix, and what's left for you</h3>
+        <ul class="facts">
+          <li data-i18n="clubmaster.li.find-the-problems"><b>Find the problems:</b> up to three, biggest first, each in one sentence with its gain in closeness · two moves that only help together count as one problem · about a minute</li>
+          <li data-i18n="clubmaster.li.fix-that-problem"><b>FIX:</b> that problem's moves as one Live undo step; measured, and undone unless better · the card turns green when kept · Cmd+Z in Live takes a kept fix back</li>
+          <li data-i18n="clubmaster.li.before-after-on"><b>Before / After</b> on each problem, level-matched</li>
+          <li data-i18n="clubmaster.li.left-for-you"><b>Left for you:</b> up to four lines after the result for what MIX can't do itself, starting with "No room at …" when two sounds fill the same range and EQ can't separate them</li>
+          <li data-i18n="clubmaster.li.the-live-link"><b>The Live link:</b> ClubBridge, a Control Surface script the installer puts in Live's User Library · one-time step: Live › Settings › Link, Tempo &amp; MIDI › Control Surface › ClubBridge, Input and Output None</li>
+          <li data-i18n="clubmaster.li.several-clubmasters-in"><b>Several ClubMasters in a set:</b> MIX talks to the one hearing music</li>
+          <li data-i18n="clubmaster.li.other-daws-the"><b>Other DAWs:</b> the same problem list tells you what to change by hand; COMPARE, the reference player, level match and the master chain all work</li>
+          <li data-i18n="clubmaster.li.nothing-ticked-mix"><b>Nothing ticked:</b> MIX, FIX and COMPARE aim at the built-in club / house target</li>
+        </ul>
+      </div>
+    </div>
+    <p data-i18n="clubmaster.p.ableton-and-ableton-2" class="tmnote">Ableton and Ableton Live are trademarks of Ableton AG.</p>
+  </div></section>
+
+  <section class="band" id="specs"><div class="wrap">
+    <h2 data-i18n="clubmaster.h2.loudness-meters-latency" class="sec-title">Loudness, meters, latency</h2>
+    <dl class="spec">
+      <dt data-i18n="clubmaster.dt.targets">Targets</dt><dd data-i18n="clubmaster.dd.streaming-14-loud">Streaming −14 · Loud −9 · Club −7 LUFS (ITU-R BS.1770 / EBU R128), measured on the loudest part of your mix · ceiling −1.0 dBTP always</dd>
+      <dt data-i18n="clubmaster.dt.where-it-lands">Where it lands</dt><dd data-i18n="clubmaster.dd.within-lu-of">Within 0.5 LU of the target on every test mix, typically within 0.05 LU · a whole song with a quiet intro reads lower than its loudest part · in our tests, October 2026</dd>
+      <dt data-i18n="clubmaster.dt.true-peak">True peak</dt><dd data-i18n="clubmaster.dd.worst-case-10">Worst case −1.10 dBTP across 44.1, 48, 88.2, 96 and 192 kHz and block sizes from 32 to 4,096, measured with an independent 8× meter · in our tests, October 2026</dd>
+      <dt data-i18n="clubmaster.dt.listen">LISTEN</dt><dd data-i18n="clubmaster.dd.learns-12-of">Learns 12 s of the loudest part · starts by itself on the first music · restarts from any part 3 dB louder · never re-adapts after that · first master about 15–20 s after play</dd>
+      <dt data-i18n="clubmaster.dt.amount">AMOUNT</dt><dd data-i18n="clubmaster.dd.0100-scales-every">0–100% scales every stage at once, loudness included · 0% leaves the mix untouched, still under the ceiling</dd>
+      <dt data-i18n="clubmaster.dt.before-after">Before / After</dt><dd data-i18n="clubmaster.dd.before-is-your">BEFORE is your mix through gain, clipper and limiter only, so it's as loud and under the same ceiling: the switch changes the mastering moves, not the volume · matched within 0.3 dB</dd>
+      <dt data-i18n="clubmaster.dt.meters">Meters</dt><dd data-i18n="clubmaster.dd.integrated-lufs-with">Integrated LUFS with RESET · short-term 3 s with the target marked · true peak · limiter gain reduction · a summary line of what the master did</dd>
+      <dt data-i18n="clubmaster.dt.latency">Latency</dt><dd data-i18n="clubmaster.dd.319-samples-at">2,319 samples at 48 kHz, 48.3 ms · the same for every setting, target, BYPASS and BEFORE · reported to the host</dd>
+      <dt data-i18n="clubmaster.dt.oversampling">Oversampling</dt><dd data-i18n="clubmaster.dd.heat-clip-limiter">HEAT 2× · CLIP 2× · limiter clip stage 4× · true-peak estimate 8×</dd>
+      <dt data-i18n="clubmaster.dt.sample-rates">Sample rates</dt><dd data-i18n="clubmaster.dd.44-to-192">44.1 to 192 kHz · stereo or mono</dd>
+      <dt data-i18n="clubmaster.dt.safety">Safety</dt><dd data-i18n="clubmaster.dd.bypass-is-click">BYPASS is click-free and latency-matched · bad input (NaN, infinity) comes out finite and under the ceiling · no allocation and no locks on the audio thread · in our tests, October 2026</dd>
+      <dt data-i18n="clubmaster.dt.automation">Automation</dt><dd data-i18n="clubmaster.dd.all-17-parameters">All 17 parameters: AMOUNT, TARGET, BEFORE, BYPASS, six stage switches, six trims, LIMITER STYLE</dd>
+      <dt data-i18n="clubmaster.dt.sessions">Sessions</dt><dd data-i18n="clubmaster.dd.settings-window-size">Settings, window size, the learned plan and measurements are saved with the project, about 3 KB, never audio or licence data · a reloaded session sounds the same and comes back mastered without listening again</dd>
+    </dl>
+  </div></section>
+
+  <section class="band" id="measured"><div class="wrap">
+    <h2 data-i18n="clubmaster.h2.measured" class="sec-title">Measured</h2>
+    <p data-i18n="clubmaster.p.each-stage-of" class="lead-line">Each stage of ClubMaster's chain, measured. Our own numbers, in our tests, October 2026; resonance taming also against soothe3, with its wins shown too.</p>
+    <div class="cmps">
+      <div class="cmp">
+        <h3 data-i18n="clubmaster.h3.low-end-through">Low end through the whole chain</h3>
+        <p data-i18n="clubmaster.p.clubmaster-with-heat" class="sub">ClubMaster with HEAT's low-end mode, before → after · lower is cleaner</p>
+        <dl class="spec">
+          <dt data-i18n="clubmaster.dt.50-hz-bass">50 Hz bass distortion</dt><dd data-i18n="clubmaster.dd.28-42-db">−28.5 → <b>−42.7 dB</b></dd>
+          <dt data-i18n="clubmaster.dt.30-hz-bass">30 Hz bass distortion</dt><dd data-i18n="clubmaster.dd.28-40-db">−28.2 → <b>−40.0 dB</b></dd>
+          <dt data-i18n="clubmaster.dt.bass-dirtying-the">Bass dirtying the vocals (50 Hz + 1 kHz IMD)</dt><dd data-i18n="clubmaster.dd.18-28-db">−18.9 → <b>−28.9 dB</b></dd>
+          <dt data-i18n="clubmaster.dt.bass-mono-mono">Bass mono (MONO 0.6, side at 50 Hz)</dt><dd data-i18n="clubmaster.dd.db">−4.1 → <b>−7.6 dB</b></dd>
+          <dt data-i18n="clubmaster.dt.on-club-tracks">On 3 club tracks at −9 LUFS</dt><dd data-i18n="clubmaster.dd.distortion-34-db">Distortion 3–4 dB lower · 40–100 Hz bass kept within ±0.3 dB (lost up to 0.8 dB before)</dd>
+        </dl>
+        <p data-i18n="clubmaster.p.clubmaster-real-chain" class="method">ClubMaster's real chain, every stage on, Loud target, Modern limiter, 44.1 kHz, development build, October 19, 2026. Music: 30 s of three club tracks. Cost: the 31.5 Hz band comes out 0.3–0.7 dB louder than before.</p>
+      </div>
+      <div class="cmp">
+        <h3 data-i18n="clubmaster.h3.saturation-heat">Saturation (HEAT)</h3>
+        <p data-i18n="clubmaster.p.bass-distortion-when" class="sub">Bass distortion when set to 5% distortion at 1 kHz · lower is cleaner</p>
+        <dl class="spec">
+          <dt data-i18n="clubmaster.dt.30-hz">30 Hz</dt><dd data-i18n="clubmaster.dd.15">1.15%</dd>
+          <dt data-i18n="clubmaster.dt.50-hz">50 Hz</dt><dd data-i18n="clubmaster.dd.97">0.97%</dd>
+          <dt data-i18n="clubmaster.dt.100-hz">100 Hz</dt><dd data-i18n="clubmaster.dd.04">2.04%</dd>
+          <dt data-i18n="clubmaster.dt.kick-vocal-imd">Kick + vocal IMD (50 Hz + 1 kHz)</dt><dd data-i18n="clubmaster.dd.58">4.58%</dd>
+        </dl>
+        <p data-i18n="clubmaster.p.in-our-tests" class="method">In our tests, October 2026, on ClubHeat's TAPE at its best quality setting; ClubMaster's HEAT runs the same code path with the low-end mode on. Bass level change at 5%: +0.6 to +1.0 dB. HEAT's compressor uses different settings in ClubMaster, so ClubHeat's compressor results are not shown here.</p>
+      </div>
+      <div class="cmp">
+        <h3 data-i18n="clubmaster.h3.limiter-limit">Limiter (LIMIT)</h3>
+        <p data-i18n="clubmaster.p.modern-style-default" class="sub">Modern style (default) · 15 club tracks: 3 of ours, 12 released under Creative Commons licences · pumping lower is better, distortion more negative is cleaner</p>
+        <dl class="spec">
+          <dt data-i18n="clubmaster.dt.pumping-at-lufs">Pumping at −8 LUFS</dt><dd data-i18n="clubmaster.dd.27-db-on">0.27 dB on average · range 0.00–1.13 dB</dd>
+          <dt data-i18n="clubmaster.dt.pumping-at-lufs-2">Pumping at −7 LUFS</dt><dd data-i18n="clubmaster.dd.61-db-on">0.61 dB on average · range 0.06–1.90 dB</dd>
+          <dt data-i18n="clubmaster.dt.target-loudness-reached">Target loudness reached</dt><dd data-i18n="clubmaster.dd.15-of-15">15 of 15 tracks at −8 LUFS · 12 of 15 at −7; the other three fell 0.3–1.1 dB short</dd>
+          <dt data-i18n="clubmaster.dt.50-hz-bass-2">50 Hz bass, pushed 12 dB into the limiter</dt><dd data-i18n="clubmaster.dd.distortion-105-db">Distortion −105 dB</dd>
+          <dt data-i18n="clubmaster.dt.30-hz-bass-2">30 Hz bass, same test</dt><dd data-i18n="clubmaster.dd.distortion-94-db">Distortion −94 dB</dd>
+          <dt data-i18n="clubmaster.dt.intermodulation-60-hz">Intermodulation (60 Hz + 7 kHz, SMPTE)</dt><dd data-i18n="clubmaster.dd.43-db">−43 dB</dd>
+          <dt data-i18n="clubmaster.dt.where-it-struggles">Where it struggles</dt><dd data-i18n="clubmaster.dd.above-db-of">Above 1 dB of pumping at −6 LUFS on dense tracks</dd>
+        </dl>
+        <p data-i18n="clubmaster.p.in-our-tests-2" class="method">In our tests, October 19, 2026, one Mac, ClubMaster development build. Pumping is the gain dip after each kick, read off 5 ms gain curves.</p>
+      </div>
+      <div class="cmp">
+        <h3 data-i18n="clubmaster.h3.clipper-clip">Clipper (CLIP)</h3>
+        <p data-i18n="clubmaster.p.hard-clipping-tight" class="sub">Hard clipping, Tight engine · more negative is cleaner</p>
+        <dl class="spec">
+          <dt data-i18n="clubmaster.dt.aliasing-khz-tone">Aliasing (9 kHz tone, +3 dB over the ceiling)</dt><dd data-i18n="clubmaster.dd.54-db">−54.6 dB</dd>
+          <dt data-i18n="clubmaster.dt.music-artefacts-three">Music artefacts (three club tracks)</dt><dd data-i18n="clubmaster.dd.27-db">−27.0 dB</dd>
+        </dl>
+        <p data-i18n="clubmaster.p.in-our-tests-3" class="method">In our tests, default quality, 44.1 kHz, October 2026. Measured on ClubClip's Tight engine, which ClubMaster runs as its CLIP stage.</p>
+      </div>
+      <div class="cmp">
+        <h3 data-i18n="clubmaster.h3.resonance-taming-tame">Resonance taming (TAME) vs soothe3</h3>
+        <p data-i18n="clubmaster.p.each-set-to" class="sub">Each set to take the same 6 dB off a 3 kHz ring · how much else changed, closer to 0 is cleaner</p>
+        <table>
+          <thead><tr><th></th><th data-i18n="clubmaster.th.neighbours">Neighbours</th><th data-i18n="clubmaster.th.plain-noise">Plain noise</th><th data-i18n="clubmaster.th.broad-build-up">Broad build-up cut</th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="clubmaster.td.clubmaster-tame-surgical" class="us">ClubMaster TAME (SURGICAL)</td><td data-i18n="clubmaster.td.01-db" class="us">0.01 dB</td><td data-i18n="clubmaster.td.01-db-2" class="us">−0.01 dB</td><td data-i18n="clubmaster.td.32-db">−0.32 dB</td></tr>
+            <tr><td data-i18n="clubmaster.td.soothe3-soft">soothe3 soft</td><td data-i18n="clubmaster.td.41-db">0.41 dB</td><td data-i18n="clubmaster.td.52-db">−0.52 dB</td><td data-i18n="clubmaster.td.22-db">−2.22 dB</td></tr>
+            <tr><td data-i18n="clubmaster.td.soothe3-hard">soothe3 hard</td><td data-i18n="clubmaster.td.11-db">1.11 dB</td><td data-i18n="clubmaster.td.66-db">−0.66 dB</td><td data-i18n="clubmaster.td.37-db" class="us">−2.37 dB</td></tr>
+          </tbody>
+        </table>
+        <p data-i18n="clubmaster.p.in-our-tests-4" class="method">In our tests, 44.1 kHz, October 19, 2026, on ClubTame's SURGICAL engine, which ClubMaster runs as its TAME stage (with its own band, 200 Hz–12 kHz, and timing). soothe3 1.0.5 at its defaults except mode and depth. soothe3 evens out broad build-ups more: SURGICAL only goes after clear peaks. Neighbours = 700 Hz–1.5 kHz and 6–12 kHz.</p>
+      </div>
+          </div>
+    <p data-i18n="clubmaster.p.soothe-is-trademark" class="tmnote">soothe is a trademark of oeksound. ClubPlugins is not affiliated with, sponsored or endorsed by oeksound.</p>
+  </div></section>
+
+  <section class="band" id="upgrades"><div class="wrap">
+    <h2 data-i18n="clubmaster.h2.upgrades-in-progress" class="sec-title">Upgrades in progress</h2>
+    <p data-i18n="clubmaster.p.free-updates-for" class="lead-line">Free updates for everyone who buys ClubMaster.</p>
+    <ul class="facts">
+      <li data-i18n="clubmaster.li.goal-every-stage"><b>Goal:</b> every stage measured, every result published here, and each one improved in free updates</li>
+      <li data-i18n="clubmaster.li.where-it-stands"><b>Where it stands:</b> saturation, clipping, limiting and resonance taming are measured above; resonance taming leads soothe3 on neighbouring frequencies and plain noise, and soothe3 evens out broad build-ups more; the low-end mode and the new limiter are in testing</li>
+      <li data-i18n="clubmaster.li.low-end-heat"><b>Low end:</b> HEAT's low-end mode and the new limiter, measured above, in testing now</li>
+      <li data-i18n="clubmaster.li.elements-stem-splitting"><b>Elements (stem splitting):</b> being refined further before its beta</li>
+      <li data-i18n="clubmaster.li.release-check-in"><b>Release check:</b> in design</li>
+    </ul>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <h2 data-i18n="clubmaster.h2.five-effects" class="sec-title">Five effects</h2>
+    <dl class="spec">
+      <dt data-i18n="clubmaster.dt.clubtame">ClubTame</dt><dd data-i18n="clubmaster.dd.removes-harsh-resonances">Removes harsh resonances</dd>
+      <dt data-i18n="clubmaster.dt.clubeq">ClubEQ</dt><dd data-i18n="clubmaster.dd.64-band-dynamic">64-band dynamic EQ</dd>
+      <dt data-i18n="clubmaster.dt.clublimit">ClubLimit</dt><dd data-i18n="clubmaster.dd.true-peak-limiter">True-peak limiter</dd>
+      <dt data-i18n="clubmaster.dt.clubheat">ClubHeat</dt><dd data-i18n="clubmaster.dd.saturation-and-glue">Saturation and glue</dd>
+      <dt data-i18n="clubmaster.dt.clubclip">ClubClip</dt><dd data-i18n="clubmaster.dd.clipper">Clipper</dd>
+    </dl>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <h2 data-i18n="clubmaster.h2.details" class="sec-title">Details</h2>
+    <dl class="spec">
+      <dt data-i18n="clubmaster.dt.formats">Formats</dt><dd data-i18n="clubmaster.dd.au-vst3-standalone">AU, VST3, standalone app</dd>
+      <dt data-i18n="clubmaster.dt.mac">Mac</dt><dd data-i18n="clubmaster.dd.macos-11-or">macOS 11 or later · Apple silicon and Intel, one universal installer</dd>
+      <dt data-i18n="clubmaster.dt.windows">Windows</dt><dd data-i18n="clubmaster.dd.coming-for-windows"><span data-i18n="clubmaster.span.coming-for-windows" data-winbeta-off>Coming for Windows</span><span data-i18n="clubmaster.span.beta-vst3-only" data-winbeta>Beta, VST3 only · 64-bit Windows 10 and 11 (x64) · not code-signed yet, so Windows may warn (SmartScreen); the read-me in the ZIP has the steps · install by copying ClubMaster.vst3 to C:\Program Files\Common Files\VST3 · ClubMix is Mac-only for now · <a href="/download/clubmaster-windows">Download the Windows beta</a></span></dd>
+      <dt data-i18n="clubmaster.dt.cpu">CPU</dt><dd data-i18n="clubmaster.dd.about-of-one">About 2% of one core with every stage on, 48 kHz, 512-sample blocks, Apple silicon · COMPARE pages 1–4.5% more while music plays · in our tests, October 2026</dd>
+      <dt data-i18n="clubmaster.dt.window">Window</dt><dd data-i18n="clubmaster.dd.four-sizes-85">Four sizes, 85 / 100 / 125 / 150% of 1,220 × 818 · each instance keeps its size with the session; a new one opens at your last size</dd>
+      <dt data-i18n="clubmaster.dt.daws">DAWs</dt><dd data-i18n="clubmaster.dd.made-for-ableton">Made for Ableton Live 12 · MIX &amp; MASTER, Fix the mix and My channels need Live · in Live it goes last on the master track · in other DAWs everything else works</dd>
+      <dt data-i18n="clubmaster.dt.references">References</dt><dd data-i18n="clubmaster.dd.any-number-no">Any number, no cap in the software · WAV, AIFF, MP3, FLAC, M4A · 30 seconds to 20 minutes each · a few seconds of analysis per song · only read, never changed; only the name is shown</dd>
+      <dt data-i18n="clubmaster.dt.built-in-target">Built-in target</dt><dd data-i18n="clubmaster.dd.medians-and-1090">Medians and 10–90% ranges of 42 club and house tracks: short-term loudness −8.0 LUFS (−9.3 to −6.6), punch 8.1 dB, left / right correlation 0.96 · no track or artist data ships</dd>
+      <dt data-i18n="clubmaster.dt.targets-2">Targets</dt><dd data-i18n="clubmaster.dd.streaming-14-loud-2">Streaming −14 · Loud −9 · Club −7 LUFS · −1.0 dBTP ceiling</dd>
+      <dt data-i18n="clubmaster.dt.price">Price</dt><dd data-i18n="clubmaster.dd.30-price-includes">$30 · price includes tax · free updates through every 1.x version · key emailed within minutes · one person, up to two computers (Mac or Windows)</dd>
+      <dt data-i18n="clubmaster.dt.trial">Trial</dt><dd data-i18n="clubmaster.dd.days-everything-unlocked">7 days, everything unlocked · when it ends, audio passes through untouched at the same latency until a key is entered · all sales are final, so try first</dd>
+      <dt data-i18n="clubmaster.dt.installer">Installer</dt><dd data-i18n="clubmaster.dd.signed-and-notarised">Signed and notarised · AU and VST3 in /Library/Audio/Plug-Ins, the app in /Applications, the MIX helper and the Live script in Application Support · updates replace old versions · an uninstaller is on the disk image</dd>
+      <dt data-i18n="clubmaster.dt.privacy">Privacy</dt><dd data-i18n="clubmaster.dd.no-analytics-no">No analytics; no audio or usage data leaves your Mac · a once-a-day update check fetches the version list only</dd>
+      <dt data-i18n="clubmaster.dt.release">Release</dt><dd data-i18n="clubmaster.dd.early-access-october">Early access since October 29, 2026 · <a href="/download/clubmaster" data-download="cm">Download the 7-day trial</a> · <a href="/buy/clubmaster" data-buy="cm">Buy · $30</a></dd>
+    </dl>
+  </div></section>
+
+  <section class="band" id="list"><div class="wrap">
+    <div class="signup" data-signup>
+      <form novalidate>
+        <h2 data-i18n="clubmaster.h2.launch-email" class="sec-title">Launch email</h2>
+        <p data-i18n="clubmaster.p.one-confirmation-email" class="lead-line">One confirmation email, then launch emails only.</p>
+        <div class="field"><input data-i18n="clubmaster.input.placeholder.your-email" type="email" name="email" placeholder="Your email" autocomplete="email" required aria-label="Your email"><button data-i18n="clubmaster.button.join" class="btn" type="submit">Join</button></div>
+        <span data-i18n="clubmaster.span.products-optional" class="label">Products (optional)</span>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" name="interest" value="ClubMaster"><span data-i18n="clubmaster.span.clubmaster">ClubMaster</span></label>
+          <label class="chip"><input type="checkbox" name="interest" value="ClubTame"><span data-i18n="clubmaster.span.clubtame">ClubTame</span></label>
+          <label class="chip"><input type="checkbox" name="interest" value="ClubEQ"><span data-i18n="clubmaster.span.clubeq">ClubEQ</span></label>
+          <label class="chip"><input type="checkbox" name="interest" value="ClubLimit"><span data-i18n="clubmaster.span.clublimit">ClubLimit</span></label>
+          <label class="chip"><input type="checkbox" name="interest" value="ClubHeat"><span data-i18n="clubmaster.span.clubheat">ClubHeat</span></label>
+          <label class="chip"><input type="checkbox" name="interest" value="ClubClip"><span data-i18n="clubmaster.span.clubclip">ClubClip</span></label>
+          <label class="chip"><input type="checkbox" name="interest" value="Windows"><span data-i18n="clubmaster.span.on-windows">I'm on Windows</span></label>
+        </div>
+        <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="msg" role="status"></p>
+        <p data-i18n="clubmaster.p.unsubscribe-any-time" class="fine">Unsubscribe any time. <a href="/privacy.html">Privacy</a></p>
+      </form>
+      <div class="done" role="status"><h2 data-i18n="clubmaster.h2.you-re-on" class="sec-title">You're on the list</h2><p data-i18n="clubmaster.p.confirm-with-the" class="lead-line">Confirm with the link in your inbox.</p></div>
+    </div>
+  </div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <span data-i18n="clubmaster.span.2026-clubplugins-llc">© 2026 ClubPlugins LLC</span>
+  <a data-i18n="clubmaster.a.support-2" href="/support/">Support</a><a data-i18n="clubmaster.a.github-2" href="https://github.com/tsmartin29" rel="me noopener">GitHub</a><a data-i18n="clubmaster.a.terms" href="/terms.html">Terms</a><a data-i18n="clubmaster.a.all-sales-are" href="/refunds.html">All sales are final</a><a data-i18n="clubmaster.a.privacy" href="/privacy.html">Privacy</a><a data-i18n="clubmaster.a.support-clubplugins-com" href="mailto:support@clubplugins.com">support@clubplugins.com</a><a href="/es/clubmaster/" hreflang="es" lang="es">Español</a><a href="/nl/clubmaster/" hreflang="nl" lang="nl">Nederlands</a><a href="/it/clubmaster/" hreflang="it" lang="it">Italiano</a><a href="/pt/clubmaster/" hreflang="pt" lang="pt">Português</a>
+  <span data-i18n="clubmaster.span.ableton-and-ableton" class="tm">Ableton and Ableton Live are trademarks of Ableton AG.</span>
+</div></footer>
+<script src="/assets/site.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>
