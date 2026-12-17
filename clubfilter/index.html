@@ -405,7 +405,7 @@ footer.foot a { color: #4c4f55; text-decoration: none; }
 <header class="top"><div class="wrap">
   <a data-i18n="clubfilter.a.clubplugins" class="brand" href="/"><img src="/assets/mark-clean.png" alt="" width="22" height="22">ClubPlugins</a>
   <div class="lang" role="group" aria-label="Language"><a href="/clubfilter/" hreflang="en" lang="en" aria-current="true">EN</a><span aria-hidden="true">|</span><a href="/es/clubfilter/" hreflang="es" lang="es">ES</a><span aria-hidden="true">|</span><a href="/nl/clubfilter/" hreflang="nl" lang="nl">NL</a><span aria-hidden="true">|</span><a href="/it/clubfilter/" hreflang="it" lang="it">IT</a><span aria-hidden="true">|</span><a href="/pt/clubfilter/" hreflang="pt" lang="pt">PT</a></div>
-  <nav data-i18n="clubfilter.nav.aria-label.products" aria-label="Products"><a data-i18n="clubfilter.a.spinlist" href="/spinlist/">SpinList</a><a data-i18n="clubfilter.a.instruments" href="/instruments/">Instruments</a><a data-i18n="clubfilter.a.clubmaster" href="/clubmaster/">ClubMaster</a><a data-i18n="clubfilter.a.tools" href="/tools/" aria-current="page">Tools</a><a href="/cover4/">Partner Companies</a><a data-i18n="clubfilter.a.support" href="/support/">Support</a><a data-i18n="clubfilter.a.github" href="https://github.com/tsmartin29" rel="me noopener">GitHub</a></nav>
+  <nav data-i18n="clubfilter.nav.aria-label.products" aria-label="Products"><a data-i18n="clubfilter.a.spinlist" href="/spinlist/">SpinList</a><a data-i18n="clubfilter.a.instruments" href="/instruments/">Instruments</a><a data-i18n="clubfilter.a.clubmaster" href="/clubmaster/">ClubMaster</a><a data-i18n="clubfilter.a.tools" href="/tools/" aria-current="page">Tools</a><a data-i18n="clubfilter.a.support" href="/support/">Support</a><a data-i18n="clubfilter.a.github" href="https://github.com/tsmartin29" rel="me noopener">GitHub</a></nav>
 </div></header>
 
 <main id="top" class="cf-stage">
@@ -424,7 +424,11 @@ footer.foot a { color: #4c4f55; text-decoration: none; }
             <div class="getbox" id="getbox">
               <div class="ask">
                 <h2 data-i18n="clubfilter.h2.free-download">Free download</h2>
-                <form novalidate data-free name="clubfilter-free" method="POST" data-netlify="true" netlify-honeypot="company">
+                <form novalidate data-free name="clubfilter-free" method="POST" action="https://formsubmit.co/support@clubplugins.com">
+                  <input type="hidden" name="_subject" value="ClubPlugins site: clubfilter-free">
+                  <input type="hidden" name="_next" value="https://clubplugins.com/thanks.html">
+                  <input type="hidden" name="_captcha" value="false">
+                  <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
                   <input type="hidden" name="form-name" value="clubfilter-free">
                   <input type="hidden" name="source" value="">
                   <div class="field">
@@ -569,9 +573,11 @@ const box = document.getElementById("getbox"), form = box.querySelector("form[da
 const msg = form.querySelector(".msg"), btn = form.querySelector("button[type=submit]"), resendMsg = box.querySelector("[data-resend-msg]");
 let lastEmail = "";
 async function send(email, source) {
-  // Netlify Forms (19 Oct 2026, Kit account on hold): the email is stored in Netlify's form inbox "clubfilter-free".
-  const body = new URLSearchParams({ "form-name": "clubfilter-free", email, source, company: "" });
-  try { await fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: body.toString() }); } catch (e) {}
+  // FormSubmit (17 Dec 2026, site moved off Netlify to GitHub Pages): the email goes to support@clubplugins.com, and the
+  // sender gets one autoresponse with the ClubFilter download link. The hidden "company" field stays the honeypot.
+  try { await fetch("https://formsubmit.co/ajax/support@clubplugins.com", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify({ _subject: "ClubPlugins site: clubfilter-free", _template: "table", _honey: "", form: "clubfilter-free", email, source,
+      _autoresponse: "Thanks for getting ClubFilter. Your free download (macOS 11 or later, AU, VST3 and standalone app): https://clubplugins.com/download/clubfilter/ . Questions: support@clubplugins.com" }) }); } catch (e) {}
   if (CONFIG.kitFreeFormId) { try { await kit(CONFIG.kitFreeFormId, email, "clubfilter-free", source); } catch (e) {} }
   return "sent";
 }

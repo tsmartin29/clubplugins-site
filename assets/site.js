@@ -53,12 +53,14 @@ async function kit(formId, email, interests, source) {
   try { const r = await fetch("https://app.kit.com/forms/" + formId + "/subscriptions", { method: "POST", body: data, headers: { Accept: "application/json" }, signal: stop.signal }); return { ok: r.ok, res: await r.json().catch(() => ({})) }; }
   catch (e) { return { ok: false, res: {} }; } finally { clearTimeout(timer); }
 }
-// Netlify Forms (19 Oct 2026): every email is ALSO stored in Netlify's form inbox, so nothing is lost while Kit is on hold.
-// The forms "trial-signup", "launch-list" and "phone-capture" are declared as hidden static forms in index.html (Netlify detects them at deploy).
-async function netlifyForm(name, fields) {
-  const body = new URLSearchParams({ "form-name": name, company: "", ...fields });
-  const stop = new AbortController(); const timer = setTimeout(() => stop.abort(), 4000);
-  try { const r = await fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: body.toString(), signal: stop.signal }); return r.ok; }
+// FormSubmit (17 Dec 2026): the site moved from Netlify to GitHub Pages, so every email goes to support@clubplugins.com through
+// formsubmit.co (free, no server). "reply" is the one email the sender gets back (the download link); empty = none.
+async function sendForm(name, fields, reply) {
+  const body = { _subject: "ClubPlugins site: " + name, _template: "table", _honey: "", form: name, ...fields };
+  if (reply) body._autoresponse = reply;
+  const stop = new AbortController(); const timer = setTimeout(() => stop.abort(), 8000);
+  try { const r = await fetch("https://formsubmit.co/ajax/support@clubplugins.com", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(body), signal: stop.signal });
+    const j = await r.json().catch(() => ({})); return r.ok && String(j.success) === "true"; }
   catch (e) { return false; } finally { clearTimeout(timer); }
 }
 
@@ -84,8 +86,8 @@ document.querySelectorAll("[data-download]").forEach(a => { const url = CONFIG.d
 document.querySelectorAll("[data-buy]").forEach(a => { const url = CONFIG.buy[a.dataset.buy]; if (CONFIG.storeOpen && url) { a.href = withUtm(url); a.rel = "noopener"; } });
 document.querySelectorAll('a[href*="/buy/"]').forEach(a => { a.href = withUtm(a.getAttribute("href")); });
 
-// EMAIL THE LINK (20 Oct 2026): every phone / trial / ClubFilter submission is stored by Netlify Forms and the Netlify function
-// submission-created (Release_Tool/netlify_functions) emails ONE download-link message through Resend (no marketing list).
+// EMAIL THE LINK (17 Dec 2026): every phone / trial / ClubFilter submission goes to support@clubplugins.com through FormSubmit,
+// whose autoresponse sends the sender ONE download-link message (no marketing list).
 // So the phone states say "Sent", keep a copy-link button as a fallback, and the fine print promises exactly that one email.
 // (The older Kit "KIT LOCKED" wording is gone; Kit is still called but not relied on.)
 function copyLinkButton(target, text, url) {
@@ -134,7 +136,7 @@ if (CONFIG.kitTrialFormId && tbox.showModal) {
     if (!validEmail(email)) { tmsg.textContent = T("Check the email address.", "Revisa la dirección de correo."); tmsg.className = "msg show err"; return; }
     tSubmit.disabled = true; tSubmit.textContent = "…";
     const tSource = "trial-" + (onPhone ? "phone-" : "") + utm();
-    const [tStored] = await Promise.all([netlifyForm("trial-signup", { email, product: tName, phone: onPhone ? "yes" : "no", source: tSource }), kit(CONFIG.kitTrialFormId, email, tName, tSource)]);
+    const [tStored] = await Promise.all([sendForm("trial-signup", { email, product: tName, phone: onPhone ? "yes" : "no", source: tSource }, "Your " + tName + " download for Mac: " + new URL(tUrl, location.href).href + " . Questions: support@clubplugins.com"), kit(CONFIG.kitTrialFormId, email, tName, tSource)]);
     tSubmit.disabled = false; tSubmit.textContent = onPhone ? T("Email me the link", "Envíame el enlace") : T("Download", "Descargar");   // KIT LOCKED: was "Email me the link"
     if (!tStored && onPhone) { tmsg.textContent = T("Error. Try again or email support@clubplugins.com.", "Error. Inténtalo de nuevo o escribe a support@clubplugins.com."); tmsg.className = "msg show err"; return; }
     lead("trial-" + tName);
@@ -153,7 +155,7 @@ document.querySelectorAll("[data-phonecap]").forEach(form => {
     if (!validEmail(email)) { msg.textContent = T("Check the email address.", "Revisa la dirección de correo."); msg.className = "msg show err"; return; }
     btn.disabled = true; btn.textContent = "…";
     const pSource = "trial-phone-hero-" + utm(), pProducts = form.dataset.phonecap || "All trials";
-    const [pStored] = await Promise.all([netlifyForm("phone-capture", { email, products: pProducts, source: pSource }), kit(CONFIG.kitTrialFormId || CONFIG.kitFormId, email, pProducts, pSource)]);
+    const [pStored] = await Promise.all([sendForm("phone-capture", { email, products: pProducts, source: pSource }, "Open this on your Mac to download ClubPlugins: https://clubplugins.com" + PFX + "/ . Questions: support@clubplugins.com"), kit(CONFIG.kitTrialFormId || CONFIG.kitFormId, email, pProducts, pSource)]);
     btn.disabled = false; btn.textContent = label;
     if (!pStored) { msg.textContent = T("Error. Try again or email support@clubplugins.com.", "Error. Inténtalo de nuevo o escribe a support@clubplugins.com."); msg.className = "msg show err"; return; }
     lead("phone-hero");
@@ -175,7 +177,7 @@ document.querySelectorAll("[data-signup]").forEach(box => {
     const interests = [...form.querySelectorAll("[name=interest]:checked")].map(i => i.value);
     const btn = form.querySelector("button[type=submit]"), label = btn.textContent;
     btn.disabled = true; btn.textContent = "…";
-    const [stored, { ok, res }] = await Promise.all([netlifyForm("launch-list", { email, interests: interests.join(", "), source: utm() }), kit(CONFIG.kitFormId, email, interests.join(", "), utm())]);
+    const [stored, { ok, res }] = await Promise.all([sendForm("launch-list", { email, interests: interests.join(", "), source: utm() }), kit(CONFIG.kitFormId, email, interests.join(", "), utm())]);
     btn.disabled = false; btn.textContent = label;
     if (!stored && (!ok || res.status !== "success")) {   // an error only when neither Netlify nor Kit took it
       const why = (res.errors && res.errors.messages || []).join(" ");
@@ -196,9 +198,7 @@ function loadPixel() {
   ids.forEach(id => fbq("trackSingle", id, "PageView"));
 }
 function store(k, v) { try { v === undefined ? (v = localStorage.getItem(k)) : localStorage.setItem(k, v); } catch (e) {} return v; }
-// 5 Nov 2026 (owner, "pixel option A"): no Meta pixel on the Cover4 pages (partner-company audience)
-const NO_PIXEL = /^\/(?:(?:es|nl|it|pt)\/)?cover4(?:\/|$)/.test(location.pathname);
-if (CONFIG.metaPixelId && !NO_PIXEL) {
+if (CONFIG.metaPixelId) {
   const tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || "");
   const choice = store("cp-consent");
   const EUROPE = /^(Europe\/|Atlantic\/(Canary|Madeira|Azores|Reykjavik|Faroe)|Asia\/(Nicosia|Famagusta)|Arctic\/Longyearbyen|Indian\/(Reunion|Mayotte)|America\/(Guadeloupe|Martinique|Cayenne|St_Barthelemy|Marigot))/;
