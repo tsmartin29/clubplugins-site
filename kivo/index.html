@@ -145,13 +145,13 @@ footer{padding:18px 0 40px;font-size:.82rem;color:#9fb0c9}
     if(o.website){document.body.classList.add('show-done');return}
     o.elapsed=Date.now()-t0;o.js='1';delete o.website;o._honey='';o._subject='Kivo driver list: '+o.name.trim().slice(0,40);o._template='table';
     go.disabled=true;set('','Sending...');
-    fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(o)})
+    fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(o),signal:(window.AbortSignal&&AbortSignal.timeout)?AbortSignal.timeout(30000):undefined})
       .then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j}})})
       .then(function(x){
         if(x.ok&&String(x.j.success)==='true'){document.body.classList.add('show-done');var dn=document.getElementById('done');dn.focus();dn.scrollIntoView({block:'center'})}
         else{go.disabled=false;set('err','Could not send. Try again, or call 847-906-3427.')}
       })
-      .catch(function(){go.disabled=false;set('err','No connection. Check your signal and try again.')});
+      .catch(function(){go.disabled=false;set('err','Could not send. Try again, or call 847-906-3427.')});
   });
 })();
 </script>
