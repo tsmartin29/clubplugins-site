@@ -58,7 +58,7 @@ async function kit(formId, email, interests, source) {
 async function sendForm(name, fields, reply) {
   const body = { _subject: "ClubPlugins site: " + name, _template: "table", _honey: "", form: name, ...fields };
   if (reply) body._autoresponse = reply;
-  const stop = new AbortController(); const timer = setTimeout(() => stop.abort(), 8000);
+  const stop = new AbortController(); const timer = setTimeout(() => stop.abort(), 25000);   // FormSubmit often needs 10-60 s
   try { const r = await fetch("https://formsubmit.co/ajax/support@clubplugins.com", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(body), signal: stop.signal });
     const j = await r.json().catch(() => ({})); return r.ok && String(j.success) === "true"; }
   catch (e) { return false; } finally { clearTimeout(timer); }
