@@ -1,0 +1,44 @@
+{
+  "products": {
+    "ClubOrgan": {
+      "version": "0.3.1",
+      "url": "https://clubplugins.com/download/cluborgan",
+      "notes": "Now runs on macOS 11 and later"
+    },
+    "ClubSynth": {
+      "version": "0.3.1",
+      "url": "https://clubplugins.com/download/clubsynth",
+      "notes": "Now runs on macOS 11 and later"
+    },
+    "ClubAnalog": {
+      "version": "0.4.1",
+      "url": "https://clubplugins.com/download/clubanalog",
+      "notes": "Now runs on macOS 11 and later"
+    },
+    "SampleGenie": {
+      "version": "0.9.9",
+      "url": "https://clubplugins.com/download/samplegenie",
+      "notes": "Now runs on macOS 11 and later"
+    },
+    "ClubFilter": {
+      "version": "1.1.0",
+      "url": "https://clubplugins.com/download/clubfilter",
+      "notes": "Journey lanes: draw each layer's intensity over 1 to 32 bars, locked to the song."
+    },
+    "ClubMaster": {
+      "version": "1.0.0",
+      "url": "https://clubplugins.com/download/clubmaster",
+      "notes": "Early access",
+      "windows": {
+        "version": "1.0.0",
+        "url": "https://clubplugins.com/clubmaster#windows",
+        "notes": "Windows beta: the VST3 plug-in. The standalone app and ClubMix are Mac-only for now."
+      }
+    },
+    "ClubFill": {
+      "version": "1.0.0",
+      "url": "https://clubplugins.com/download/clubfill",
+      "notes": "First release: fills, builds and drops that land on the drop. Drop hits: Crash, Noise Crash, Noise Pump."
+    }
+  }
+}

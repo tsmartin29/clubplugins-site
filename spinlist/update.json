@@ -1,0 +1,30 @@
+{
+ "version": "1.3.1",
+ "released": "2026-11-03",
+ "notes": [
+  "Import from Serato now finds libraries kept in unusual places. Choose Add a _Serato_ folder, then pick the _Serato_ folder or the drive that holds it. A copy from a backup or from another computer works, and SpinList remembers the folders you pick for the next import.",
+  "Serato 5 saves some beat grids as a tempo map. SpinList reads maps with a single tempo. A map with several tempo changes is not read yet: the scan and the import now count those tracks and say so. Their cues, loops and colors still come in, and the track keeps SpinList's own beat grid.",
+  "SpinList only reads Serato. Your Serato library, crates and music files are never changed."
+ ],
+ "notes_es": [
+  "La importaci\u00f3n de Serato encuentra bibliotecas que est\u00e1n en lugares poco habituales. Elige A\u00f1adir una carpeta _Serato_ y selecciona la carpeta _Serato_ o la unidad que la contiene. Sirve tambi\u00e9n una copia de una copia de seguridad o de otro ordenador, y SpinList recuerda las carpetas que eliges para la pr\u00f3xima importaci\u00f3n.",
+  "Serato 5 guarda algunos grids como un mapa de tempo. SpinList lee los mapas con un solo tempo. Un mapa con varios cambios de tempo todav\u00eda no se lee: el an\u00e1lisis previo y la importaci\u00f3n ahora cuentan esas pistas y lo dicen. Sus cues, loops y colores entran igual, y la pista conserva el grid propio de SpinList.",
+  "SpinList solo lee Serato. Tu biblioteca de Serato, tus crates y tus archivos de m\u00fasica nunca se cambian."
+ ],
+ "critical": false,
+ "min_macos": "12",
+ "channel": "stable",
+ "downloads": {
+  "arm64": {
+   "url": "https://github.com/clubplugins/downloads/releases/download/spinlist-1.3.1/SpinList-1.3.1-arm64.dmg",
+   "sha256": "951890c0fc3b87a9ca1db26e35958f251c5722dca5be8093e24b341052cb3252",
+   "size": 156537253
+  },
+  "x86_64": {
+   "url": "https://github.com/clubplugins/downloads/releases/download/spinlist-1.3.1/SpinList-1.3.1-intel.dmg",
+   "sha256": "3488ef1b7b56e2d85652110fd93659f4c22e2eda4cadf86353f53fad4b542e7b",
+   "size": 162686129
+  }
+ },
+ "sig": "lCRH5l1BAuGYhgjyKkPb89iFmqAlD3HWwkWY8VkSjglWLSzmZgH_F3RraWKWCmZnKVC0BZeOxfIWtVpbfpl8Cg"
+}

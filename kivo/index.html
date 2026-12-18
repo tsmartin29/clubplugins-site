@@ -95,7 +95,7 @@ footer{padding:18px 0 40px;font-size:.82rem;color:#9fb0c9}
 </section>
 
 <main id="main">
-<form id="f" method="post" action="/.netlify/functions/kivo-signup" novalidate>
+<form id="f" method="post" action="https://formsubmit.co/ajax/kivo@clubplugins.com" novalidate>
   <div class="hp" aria-hidden="true"><label for="website">Leave this empty</label><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
   <div class="field"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" required maxlength="80"></div>
   <div class="field"><label for="phone">Phone</label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" required maxlength="30" placeholder="847-555-0123"></div>
@@ -142,13 +142,14 @@ footer{padding:18px 0 40px;font-size:.82rem;color:#9fb0c9}
     if(!o.make.trim()||!o.model.trim())return set('err','Enter the vehicle make and model.');
     if(!/^(19|20)\d\d$/.test(o.year.trim()))return set('err','Enter the vehicle year, like 2021.');
     if(!o.tier)return set('err','Choose Limo, SUV or Sedan.');
-    o.elapsed=Date.now()-t0;o.js='1';
+    if(o.website){document.body.classList.add('show-done');return}
+    o.elapsed=Date.now()-t0;o.js='1';delete o.website;o._honey='';o._subject='Kivo driver list: '+o.name.trim().slice(0,40);o._template='table';
     go.disabled=true;set('','Sending...');
-    fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(o)})
+    fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(o)})
       .then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j}})})
       .then(function(x){
-        if(x.ok&&x.j.ok){document.body.classList.add('show-done');var dn=document.getElementById('done');dn.focus();dn.scrollIntoView({block:'center'})}
-        else{go.disabled=false;set('err',(x.j&&x.j.error)||'Could not send. Try again.')}
+        if(x.ok&&String(x.j.success)==='true'){document.body.classList.add('show-done');var dn=document.getElementById('done');dn.focus();dn.scrollIntoView({block:'center'})}
+        else{go.disabled=false;set('err','Could not send. Try again, or call 847-906-3427.')}
       })
       .catch(function(){go.disabled=false;set('err','No connection. Check your signal and try again.')});
   });
