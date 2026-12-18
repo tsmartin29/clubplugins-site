@@ -8,8 +8,8 @@ const CONFIG = {
   storeOpen: true,
   // Prices (owner, 18 Oct): ClubOrgan, ClubSynth, ClubAnalog, SampleGenie $10 each (ClubFill $10, owner Nov 3); SpinList free (no Buy); no bundles.
   // Buy = clubplugins.com/buy/<product>; the server redirects each to its current Stripe link.
-  buy: { co: "https://clubplugins.com/buy/cluborgan", cs: "https://clubplugins.com/buy/clubsynth", ca: "https://clubplugins.com/buy/clubanalog", sg: "https://clubplugins.com/buy/samplegenie", cm: "https://clubplugins.com/buy/clubmaster", cf: "https://clubplugins.com/buy/clubfill" },
-  downloads: { co: "https://clubplugins.com/download/cluborgan", cs: "https://clubplugins.com/download/clubsynth", ca: "https://clubplugins.com/download/clubanalog", sg: "https://clubplugins.com/download/samplegenie", spinlist: "https://clubplugins.com/download/spinlist", cm: "https://clubplugins.com/download/clubmaster", cf: "https://clubplugins.com/download/clubfill" },
+  buy: { co: "/buy/cluborgan", cs: "/buy/clubsynth", ca: "/buy/clubanalog", sg: "/buy/samplegenie", cm: "/buy/clubmaster", cf: "/buy/clubfill" },
+  downloads: { co: "/download/cluborgan", cs: "/download/clubsynth", ca: "/download/clubanalog", sg: "/download/samplegenie", spinlist: "/download/spinlist", cm: "/download/clubmaster", cf: "/download/clubfill" },
   audio: { cluborgan: "/assets/audio/cluborgan-showcase.mp3", clubsynth: "/assets/audio/clubsynth-showcase.mp3", clubanalog: "/assets/audio/clubanalog-showcase.mp3" },
   kitFormId: "9991064",        // Kit form "Waitlist": launch news
   kitTrialFormId: "10043497",  // Kit form "Trial": Download asks for an OPTIONAL email first (phones: required, the link is emailed)
